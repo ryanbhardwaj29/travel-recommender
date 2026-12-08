@@ -1,0 +1,130 @@
+City,State,Region,Categories,Also_Listed_As
+Manali,Himachal Pradesh,North,Hill Station;Adventure;Nature,
+Shimla,Himachal Pradesh,North,Hill Station;Heritage,
+Dharamshala,Himachal Pradesh,North,Hill Station;Religious;Adventure,McLeod Ganj
+Dalhousie,Himachal Pradesh,North,Hill Station;Nature,Chamba
+Kasauli,Himachal Pradesh,North,Hill Station,Solan
+Kasol,Himachal Pradesh,North,Hill Station;Adventure;Nature,
+Spiti Valley,Himachal Pradesh,North,Nature;Adventure;Religious,Lahaul and Spiti
+Bir Billing,Himachal Pradesh,North,Adventure,Bir
+Mussoorie,Uttarakhand,North,Hill Station,
+Nainital,Uttarakhand,North,Hill Station;Lakes & Rivers,
+Auli,Uttarakhand,North,Hill Station;Adventure,
+Ranikhet,Uttarakhand,North,Hill Station,Almora
+Lansdowne,Uttarakhand,North,Hill Station,Pauri Garhwal
+Chopta,Uttarakhand,North,Hill Station;Adventure,
+Rishikesh,Uttarakhand,North,Religious;Adventure,
+Haridwar,Uttarakhand,North,Religious,
+Kedarnath,Uttarakhand,North,Religious;Adventure,
+Badrinath,Uttarakhand,North,Religious,
+Jim Corbett,Uttarakhand,North,Wildlife;Nature,Ramnagar
+Gulmarg,Jammu and Kashmir,North,Hill Station;Adventure,
+Pahalgam,Jammu and Kashmir,North,Hill Station;Nature,
+Sonamarg,Jammu and Kashmir,North,Hill Station;Nature,Ganderbal
+Srinagar,Jammu and Kashmir,North,Lakes & Rivers;Heritage;Religious,
+Katra,Jammu and Kashmir,North,Religious,
+Leh,Ladakh,North,Nature;Adventure;Lakes & Rivers;Religious,Nubra
+Amritsar,Punjab,North,Religious;Heritage;Culture & Experiences,
+Delhi,Delhi,North,Heritage;Museum;Market & Shopping;Religious,New Delhi
+Agra,Uttar Pradesh,North,Heritage,
+Varanasi,Uttar Pradesh,North,Religious;Culture & Experiences;Heritage,
+Lucknow,Uttar Pradesh,North,Heritage;Market & Shopping,
+Mathura,Uttar Pradesh,North,Religious,
+Vrindavan,Uttar Pradesh,North,Religious,
+Ayodhya,Uttar Pradesh,North,Religious,
+Prayagraj,Uttar Pradesh,North,Religious;Heritage,
+Jaipur,Rajasthan,West,Heritage;Market & Shopping;Culture & Experiences;Museum,
+Udaipur,Rajasthan,West,Heritage;Lakes & Rivers,
+Jodhpur,Rajasthan,West,Heritage;Market & Shopping,
+Jaisalmer,Rajasthan,West,Heritage;Nature;Adventure,
+Bikaner,Rajasthan,West,Heritage,
+Chittorgarh,Rajasthan,West,Heritage,
+Pushkar,Rajasthan,West,Religious;Lakes & Rivers,
+Ajmer,Rajasthan,West,Religious;Heritage,
+Mount Abu,Rajasthan,West,Hill Station;Religious;Lakes & Rivers,
+Ranthambore,Rajasthan,West,Wildlife;Heritage,Sawai Madhopur
+Bharatpur,Rajasthan,West,Wildlife,
+Goa,Goa,West,Beach;Heritage;Market & Shopping,
+Mumbai,Maharashtra,West,Beach;Market & Shopping;Museum;Heritage,
+Lonavala,Maharashtra,West,Hill Station;Adventure,
+Mahabaleshwar,Maharashtra,West,Hill Station,
+Matheran,Maharashtra,West,Hill Station,
+Alibaug,Maharashtra,West,Beach,
+Tarkarli,Maharashtra,West,Beach;Adventure,Malvan
+Aurangabad,Maharashtra,West,Heritage,
+Shirdi,Maharashtra,West,Religious,
+Tadoba,Maharashtra,West,Wildlife,Chandrapur
+Ahmedabad,Gujarat,West,Heritage;Museum;Market & Shopping,
+Rann of Kutch,Gujarat,West,Nature;Culture & Experiences,Kutch;Bhuj
+Dwarka,Gujarat,West,Religious;Beach,
+Somnath,Gujarat,West,Religious;Beach,Gir Somnath
+Sasan Gir,Gujarat,West,Wildlife,Junagadh
+Saputara,Gujarat,West,Hill Station,Dang
+Diu,Dadra and Nagar Haveli and Daman and Diu,West,Beach;Heritage;Island,
+Daman,Dadra and Nagar Haveli and Daman and Diu,West,Beach,
+Bhopal,Madhya Pradesh,Central,Lakes & Rivers;Heritage;Museum,
+Khajuraho,Madhya Pradesh,Central,Heritage;Religious,
+Orchha,Madhya Pradesh,Central,Heritage;Religious,
+Gwalior,Madhya Pradesh,Central,Heritage,
+Ujjain,Madhya Pradesh,Central,Religious,
+Pachmarhi,Madhya Pradesh,Central,Hill Station;Waterfall;Nature,
+Jabalpur,Madhya Pradesh,Central,Waterfall;Adventure,
+Kanha,Madhya Pradesh,Central,Wildlife,Mandla
+Bandhavgarh,Madhya Pradesh,Central,Wildlife,Umaria
+Kolkata,West Bengal,East,Heritage;Museum;Culture & Experiences;Market & Shopping,
+Darjeeling,West Bengal,East,Hill Station;Culture & Experiences,
+Kalimpong,West Bengal,East,Hill Station,
+Digha,West Bengal,East,Beach,Purba Medinipur
+Sundarbans,West Bengal,East,Wildlife;Nature,South 24 Parganas
+Shantiniketan,West Bengal,East,Culture & Experiences;Heritage,Birbhum
+Puri,Odisha,East,Beach;Religious,
+Bhubaneswar,Odisha,East,Religious;Heritage,
+Bodh Gaya,Bihar,East,Religious;Heritage,
+Ranchi,Jharkhand,East,Waterfall,
+Gangtok,Sikkim,North-East,Hill Station;Religious;Nature,
+Pelling,Sikkim,North-East,Hill Station;Religious,
+Shillong,Meghalaya,North-East,Hill Station;Waterfall;Nature,
+Cherrapunji,Meghalaya,North-East,Waterfall;Nature;Adventure,
+Dawki,Meghalaya,North-East,Lakes & Rivers;Nature,West Jaintia Hills
+Tawang,Arunachal Pradesh,North-East,Hill Station;Religious;Nature,
+Ziro,Arunachal Pradesh,North-East,Nature,Lower Subansiri
+Guwahati,Assam,North-East,Religious;Lakes & Rivers,
+Kaziranga,Assam,North-East,Wildlife,Golaghat
+Majuli,Assam,North-East,Island;Culture & Experiences,
+Munnar,Kerala,South,Hill Station;Nature,
+Wayanad,Kerala,South,Hill Station;Wildlife;Waterfall,
+Alleppey,Kerala,South,Lakes & Rivers;Beach,Alappuzha
+Kumarakom,Kerala,South,Lakes & Rivers;Wildlife,Kottayam
+Kochi,Kerala,South,Heritage;Beach;Culture & Experiences,
+Varkala,Kerala,South,Beach;Nature,
+Kovalam,Kerala,South,Beach,
+Thekkady,Kerala,South,Wildlife;Culture & Experiences,
+Ooty,Tamil Nadu,South,Hill Station;Lakes & Rivers,
+Kodaikanal,Tamil Nadu,South,Hill Station;Lakes & Rivers,
+Coonoor,Tamil Nadu,South,Hill Station,
+Yercaud,Tamil Nadu,South,Hill Station,
+Chennai,Tamil Nadu,South,Beach;Museum;Religious,
+Mahabalipuram,Tamil Nadu,South,Beach;Heritage,
+Kanyakumari,Tamil Nadu,South,Beach;Religious,
+Rameswaram,Tamil Nadu,South,Religious;Beach,
+Madurai,Tamil Nadu,South,Religious;Heritage,
+Thanjavur,Tamil Nadu,South,Heritage;Religious,
+Puducherry,Puducherry,South,Beach;Heritage;Culture & Experiences,
+Coorg,Karnataka,South,Hill Station;Nature;Waterfall,Madikeri;Kodagu
+Chikmagalur,Karnataka,South,Hill Station;Nature;Adventure,Chikkamagaluru
+Gokarna,Karnataka,South,Beach;Religious,
+Murudeshwar,Karnataka,South,Beach;Religious;Adventure,
+Udupi,Karnataka,South,Beach;Religious,
+Hampi,Karnataka,South,Heritage;Religious,
+Mysuru,Karnataka,South,Heritage;Religious,
+Bengaluru,Karnataka,South,Market & Shopping;Museum;Culture & Experiences,
+Bandipur,Karnataka,South,Wildlife,Chamarajanagar
+Dandeli,Karnataka,South,Adventure;Wildlife,
+Tirupati,Andhra Pradesh,South,Religious,
+Araku Valley,Andhra Pradesh,South,Hill Station;Nature,
+Visakhapatnam,Andhra Pradesh,South,Beach;Nature,
+Hyderabad,Telangana,South,Heritage;Museum;Market & Shopping,
+Port Blair,Andaman and Nicobar Islands,South,Island;Heritage;Beach,
+Havelock Island,Andaman and Nicobar Islands,South,Beach;Island;Adventure,
+Neil Island,Andaman and Nicobar Islands,South,Beach;Island,
+Lakshadweep,Lakshadweep,South,Island;Beach;Adventure,

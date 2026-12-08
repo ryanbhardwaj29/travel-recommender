@@ -1,0 +1,16 @@
+id,factor,limit,keywords,severity,advice
+1,air,150,,1,Air quality is unhealthy: wear an N95 mask when going outside and avoid long walks.
+2,air,200,,2,Air quality is very unhealthy: limit time outdoors and keep windows closed. Carry any breathing medicines.
+3,air,300,,3,Air quality is hazardous: stay indoors as much as possible and think about postponing the trip.
+4,weather,,thunderstorm;tornado;squall,3,Thunderstorm risk: stay away from open ground and hilltops and stay indoors until it passes.
+5,weather,,heavy rain;heavy freezing rain;violent showers,2,Heavy rain expected: carry a raincoat and avoid riverbanks and low-lying roads.
+6,weather,,snow,2,Snow expected: pack warm layers and check that mountain roads are open before leaving.
+7,weather,,fog,1,Fog expected: drive slowly with the lights on and avoid driving at night.
+8,heat,38,,1,It will be very hot: drink water often and wear light clothing. Avoid the sun from 12 pm to 4 pm.
+9,heat,42,,2,Extreme heat: avoid daytime sightseeing and carry ORS. Know the signs of heatstroke.
+10,cold,5,,1,It will be cold: pack layered warm clothing with a cap and gloves.
+11,cold,0,,2,Freezing temperatures: limit time outside and keep hands and feet covered. Carry hot drinks.
+12,wind,40,,1,"Strong winds: avoid cliff edges and viewpoints, and do not go on boats."
+13,traffic,0.5,,1,Traffic is heavy: leave early and allow extra travel time.
+14,traffic,0.8,,2,Traffic is very heavy: add a few extra hours to the journey and keep your phone charged.
+15,crime,0.66,,1,Higher crime area: avoid isolated places at night and use registered transport. Keep your valuables out of sight.

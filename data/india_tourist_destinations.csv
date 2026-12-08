@@ -1,0 +1,1065 @@
+ID,Destination,City,State,State_or_UT,Region,Category,Min_Approx_Cost_INR,Budget_Tier
+1,Amber Fort,Jaipur,Rajasthan,State,West,Heritage,500,Moderate
+2,Hawa Mahal,Jaipur,Rajasthan,State,West,Heritage,300,Budget
+3,City Palace Jaipur,Jaipur,Rajasthan,State,West,Heritage,500,Moderate
+4,Jantar Mantar Jaipur,Jaipur,Rajasthan,State,West,Heritage,250,Budget
+5,Nahargarh Fort,Jaipur,Rajasthan,State,West,Heritage,350,Moderate
+6,Jaigarh Fort,Jaipur,Rajasthan,State,West,Heritage,400,Moderate
+7,Jal Mahal,Jaipur,Rajasthan,State,West,Heritage,200,Budget
+8,Albert Hall Museum,Jaipur,Rajasthan,State,West,Museum,250,Budget
+9,Birla Mandir Jaipur,Jaipur,Rajasthan,State,West,Religious,200,Budget
+10,Galtaji Temple,Jaipur,Rajasthan,State,West,Religious,250,Budget
+11,Chokhi Dhani,Jaipur,Rajasthan,State,West,Culture & Experiences,1200,Premium
+12,Johari Bazaar,Jaipur,Rajasthan,State,West,Market & Shopping,300,Budget
+13,Patrika Gate,Jaipur,Rajasthan,State,West,Heritage,150,Budget
+14,Mehrangarh Fort,Jodhpur,Rajasthan,State,West,Heritage,600,Moderate
+15,Umaid Bhawan Palace Museum,Jodhpur,Rajasthan,State,West,Museum,400,Moderate
+16,Jaswant Thada,Jodhpur,Rajasthan,State,West,Heritage,250,Budget
+17,Clock Tower and Sardar Market,Jodhpur,Rajasthan,State,West,Market & Shopping,300,Budget
+18,Osian Temples,Jodhpur,Rajasthan,State,West,Religious,400,Moderate
+19,City Palace Udaipur,Udaipur,Rajasthan,State,West,Heritage,700,Moderate
+20,Lake Pichola Boat Ride,Udaipur,Rajasthan,State,West,Lakes & Rivers,600,Moderate
+21,Jag Mandir,Udaipur,Rajasthan,State,West,Heritage,600,Moderate
+22,Fateh Sagar Lake,Udaipur,Rajasthan,State,West,Lakes & Rivers,200,Budget
+23,Sajjangarh Monsoon Palace,Udaipur,Rajasthan,State,West,Heritage,500,Moderate
+24,Bagore ki Haveli,Udaipur,Rajasthan,State,West,Culture & Experiences,300,Budget
+25,Jagdish Temple,Udaipur,Rajasthan,State,West,Religious,150,Budget
+26,Eklingji Temple,Udaipur,Rajasthan,State,West,Religious,200,Budget
+27,Jaisalmer Fort,Jaisalmer,Rajasthan,State,West,Heritage,400,Moderate
+28,Sam Sand Dunes,Jaisalmer,Rajasthan,State,West,Nature,1500,Premium
+29,Patwon ki Haveli,Jaisalmer,Rajasthan,State,West,Heritage,300,Budget
+30,Gadisar Lake,Jaisalmer,Rajasthan,State,West,Lakes & Rivers,250,Budget
+31,Kuldhara Village,Jaisalmer,Rajasthan,State,West,Heritage,400,Moderate
+32,Bada Bagh,Jaisalmer,Rajasthan,State,West,Heritage,250,Budget
+33,Tanot Mata Temple,Jaisalmer,Rajasthan,State,West,Religious,800,Moderate
+34,Pushkar Lake,Pushkar,Rajasthan,State,West,Lakes & Rivers,200,Budget
+35,Brahma Temple Pushkar,Pushkar,Rajasthan,State,West,Religious,200,Budget
+36,Ajmer Sharif Dargah,Ajmer,Rajasthan,State,West,Religious,250,Budget
+37,Ana Sagar Lake,Ajmer,Rajasthan,State,West,Lakes & Rivers,200,Budget
+38,Taragarh Fort Ajmer,Ajmer,Rajasthan,State,West,Heritage,300,Budget
+39,Ranthambore National Park,Sawai Madhopur,Rajasthan,State,West,Wildlife,1800,Premium
+40,Ranthambore Fort,Sawai Madhopur,Rajasthan,State,West,Heritage,300,Budget
+41,Chittorgarh Fort,Chittorgarh,Rajasthan,State,West,Heritage,400,Moderate
+42,Kumbhalgarh Fort,Rajsamand,Rajasthan,State,West,Heritage,450,Moderate
+43,Nathdwara Shrinathji Temple,Rajsamand,Rajasthan,State,West,Religious,250,Budget
+44,Ranakpur Jain Temple,Pali,Rajasthan,State,West,Religious,300,Budget
+45,Dilwara Temples,Mount Abu,Rajasthan,State,West,Religious,200,Budget
+46,Nakki Lake,Mount Abu,Rajasthan,State,West,Lakes & Rivers,250,Budget
+47,Guru Shikhar,Mount Abu,Rajasthan,State,West,Nature,250,Budget
+48,Junagarh Fort,Bikaner,Rajasthan,State,West,Heritage,400,Moderate
+49,Karni Mata Temple,Bikaner,Rajasthan,State,West,Religious,250,Budget
+50,Keoladeo National Park,Bharatpur,Rajasthan,State,West,Wildlife,700,Moderate
+51,Bundi Palace,Bundi,Rajasthan,State,West,Heritage,350,Moderate
+52,Raniji ki Baori,Bundi,Rajasthan,State,West,Heritage,200,Budget
+53,Garh Palace Kota,Kota,Rajasthan,State,West,Heritage,300,Budget
+54,Mandawa Havelis,Jhunjhunu,Rajasthan,State,West,Heritage,400,Moderate
+55,Sariska Tiger Reserve,Alwar,Rajasthan,State,West,Wildlife,1600,Premium
+56,Bhangarh Fort,Alwar,Rajasthan,State,West,Heritage,400,Moderate
+57,Bala Quila Alwar,Alwar,Rajasthan,State,West,Heritage,300,Budget
+58,Neemrana Fort Palace,Alwar,Rajasthan,State,West,Heritage,1500,Premium
+59,Abhaneri Chand Baori,Dausa,Rajasthan,State,West,Heritage,300,Budget
+60,Taj Mahal,Agra,Uttar Pradesh,State,North,Heritage,500,Moderate
+61,Agra Fort,Agra,Uttar Pradesh,State,North,Heritage,300,Budget
+62,Fatehpur Sikri,Agra,Uttar Pradesh,State,North,Heritage,400,Moderate
+63,Itimad-ud-Daulah Tomb,Agra,Uttar Pradesh,State,North,Heritage,200,Budget
+64,Akbar's Tomb Sikandra,Agra,Uttar Pradesh,State,North,Heritage,200,Budget
+65,Kashi Vishwanath Temple,Varanasi,Uttar Pradesh,State,North,Religious,250,Budget
+66,Dashashwamedh Ghat Ganga Aarti,Varanasi,Uttar Pradesh,State,North,Religious,200,Budget
+67,Assi Ghat,Varanasi,Uttar Pradesh,State,North,Religious,150,Budget
+68,Ganga Boat Ride Varanasi,Varanasi,Uttar Pradesh,State,North,Culture & Experiences,500,Moderate
+69,Sarnath,Varanasi,Uttar Pradesh,State,North,Heritage,300,Budget
+70,Ramnagar Fort,Varanasi,Uttar Pradesh,State,North,Heritage,250,Budget
+71,Manikarnika Ghat,Varanasi,Uttar Pradesh,State,North,Religious,150,Budget
+72,Bara Imambara,Lucknow,Uttar Pradesh,State,North,Heritage,300,Budget
+73,Chota Imambara,Lucknow,Uttar Pradesh,State,North,Heritage,200,Budget
+74,Rumi Darwaza,Lucknow,Uttar Pradesh,State,North,Heritage,100,Budget
+75,British Residency Lucknow,Lucknow,Uttar Pradesh,State,North,Heritage,200,Budget
+76,Hazratganj,Lucknow,Uttar Pradesh,State,North,Market & Shopping,400,Moderate
+77,Krishna Janmabhoomi,Mathura,Uttar Pradesh,State,North,Religious,200,Budget
+78,Dwarkadhish Temple Mathura,Mathura,Uttar Pradesh,State,North,Religious,150,Budget
+79,Govardhan Hill,Mathura,Uttar Pradesh,State,North,Religious,300,Budget
+80,Barsana Radha Rani Temple,Mathura,Uttar Pradesh,State,North,Religious,300,Budget
+81,Banke Bihari Temple,Vrindavan,Uttar Pradesh,State,North,Religious,200,Budget
+82,Prem Mandir,Vrindavan,Uttar Pradesh,State,North,Religious,200,Budget
+83,ISKCON Vrindavan,Vrindavan,Uttar Pradesh,State,North,Religious,200,Budget
+84,Ram Janmabhoomi Mandir,Ayodhya,Uttar Pradesh,State,North,Religious,250,Budget
+85,Hanuman Garhi,Ayodhya,Uttar Pradesh,State,North,Religious,150,Budget
+86,Saryu Ghat,Ayodhya,Uttar Pradesh,State,North,Religious,150,Budget
+87,Triveni Sangam,Prayagraj,Uttar Pradesh,State,North,Religious,400,Moderate
+88,Anand Bhavan,Prayagraj,Uttar Pradesh,State,North,Museum,250,Budget
+89,Allahabad Fort,Prayagraj,Uttar Pradesh,State,North,Heritage,200,Budget
+90,Khusro Bagh,Prayagraj,Uttar Pradesh,State,North,Heritage,150,Budget
+91,Dudhwa National Park,Lakhimpur Kheri,Uttar Pradesh,State,North,Wildlife,2000,Premium
+92,Jhansi Fort,Jhansi,Uttar Pradesh,State,North,Heritage,250,Budget
+93,Kushinagar Mahaparinirvana Temple,Kushinagar,Uttar Pradesh,State,North,Religious,250,Budget
+94,Chunar Fort,Mirzapur,Uttar Pradesh,State,North,Heritage,250,Budget
+95,Vindhyachal Devi Temple,Mirzapur,Uttar Pradesh,State,North,Religious,250,Budget
+96,Naimisharanya,Sitapur,Uttar Pradesh,State,North,Religious,250,Budget
+97,Gorakhnath Temple,Gorakhpur,Uttar Pradesh,State,North,Religious,200,Budget
+98,Chitrakoot Ramghat,Chitrakoot,Uttar Pradesh,State,North,Religious,300,Budget
+99,Kalinjar Fort,Banda,Uttar Pradesh,State,North,Heritage,300,Budget
+100,Shravasti Buddhist Site,Shravasti,Uttar Pradesh,State,North,Heritage,300,Budget
+101,Allen Forest Zoo,Kanpur,Uttar Pradesh,State,North,Wildlife,200,Budget
+102,JK Temple Kanpur,Kanpur,Uttar Pradesh,State,North,Religious,150,Budget
+103,Deva Sharif,Barabanki,Uttar Pradesh,State,North,Religious,200,Budget
+104,Sankisa,Farrukhabad,Uttar Pradesh,State,North,Heritage,250,Budget
+105,Nawabganj Bird Sanctuary,Unnao,Uttar Pradesh,State,North,Wildlife,250,Budget
+106,Chandra Prabha Wildlife Sanctuary,Chandauli,Uttar Pradesh,State,North,Wildlife,400,Moderate
+107,Rajdari Waterfall,Chandauli,Uttar Pradesh,State,North,Waterfall,300,Budget
+108,Worlds of Wonder,Noida,Uttar Pradesh,State,North,Culture & Experiences,1200,Premium
+109,Okhla Bird Sanctuary,Noida,Uttar Pradesh,State,North,Wildlife,200,Budget
+110,Gateway of India,Mumbai,Maharashtra,State,West,Heritage,200,Budget
+111,Marine Drive,Mumbai,Maharashtra,State,West,Nature,150,Budget
+112,Elephanta Caves,Mumbai,Maharashtra,State,West,Heritage,600,Moderate
+113,Chhatrapati Shivaji Maharaj Terminus,Mumbai,Maharashtra,State,West,Heritage,100,Budget
+114,Siddhivinayak Temple,Mumbai,Maharashtra,State,West,Religious,150,Budget
+115,Haji Ali Dargah,Mumbai,Maharashtra,State,West,Religious,150,Budget
+116,Juhu Beach,Mumbai,Maharashtra,State,West,Beach,250,Budget
+117,Sanjay Gandhi National Park,Mumbai,Maharashtra,State,West,Nature,300,Budget
+118,Kanheri Caves,Mumbai,Maharashtra,State,West,Heritage,350,Moderate
+119,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,Mumbai,Maharashtra,State,West,Museum,300,Budget
+120,Colaba Causeway,Mumbai,Maharashtra,State,West,Market & Shopping,400,Moderate
+121,Bandstand and Bandra-Worli Sea Link,Mumbai,Maharashtra,State,West,Nature,200,Budget
+122,Global Vipassana Pagoda,Mumbai,Maharashtra,State,West,Religious,200,Budget
+123,EsselWorld,Mumbai,Maharashtra,State,West,Culture & Experiences,1300,Premium
+124,Ajanta Caves,Aurangabad,Maharashtra,State,West,Heritage,600,Moderate
+125,Ellora Caves,Aurangabad,Maharashtra,State,West,Heritage,500,Moderate
+126,Bibi ka Maqbara,Aurangabad,Maharashtra,State,West,Heritage,200,Budget
+127,Daulatabad Fort,Aurangabad,Maharashtra,State,West,Heritage,250,Budget
+128,Grishneshwar Jyotirlinga,Aurangabad,Maharashtra,State,West,Religious,200,Budget
+129,Shaniwar Wada,Pune,Maharashtra,State,West,Heritage,200,Budget
+130,Aga Khan Palace,Pune,Maharashtra,State,West,Heritage,200,Budget
+131,Sinhagad Fort,Pune,Maharashtra,State,West,Heritage,300,Budget
+132,Dagdusheth Halwai Ganpati,Pune,Maharashtra,State,West,Religious,100,Budget
+133,Raja Dinkar Kelkar Museum,Pune,Maharashtra,State,West,Museum,200,Budget
+134,Bhimashankar Temple,Pune,Maharashtra,State,West,Religious,300,Budget
+135,Ashtavinayak Morgaon Temple,Pune,Maharashtra,State,West,Religious,200,Budget
+136,Lonavala,Lonavala,Maharashtra,State,West,Hill Station,800,Moderate
+137,Karla Caves,Lonavala,Maharashtra,State,West,Heritage,250,Budget
+138,Lohagad Fort,Lonavala,Maharashtra,State,West,Heritage,300,Budget
+139,Tiger Point Lonavala,Lonavala,Maharashtra,State,West,Nature,300,Budget
+140,Mahabaleshwar,Mahabaleshwar,Maharashtra,State,West,Hill Station,900,Moderate
+141,Venna Lake,Mahabaleshwar,Maharashtra,State,West,Lakes & Rivers,300,Budget
+142,Pratapgad Fort,Satara,Maharashtra,State,West,Heritage,300,Budget
+143,Kaas Plateau,Satara,Maharashtra,State,West,Nature,400,Moderate
+144,Panchgani Table Land,Panchgani,Maharashtra,State,West,Nature,300,Budget
+145,Matheran,Matheran,Maharashtra,State,West,Hill Station,900,Moderate
+146,Alibaug Beach,Alibaug,Maharashtra,State,West,Beach,500,Moderate
+147,Kolaba Fort,Alibaug,Maharashtra,State,West,Heritage,300,Budget
+148,Murud-Janjira Fort,Raigad,Maharashtra,State,West,Heritage,400,Moderate
+149,Raigad Fort,Raigad,Maharashtra,State,West,Heritage,500,Moderate
+150,Ganpatipule Beach,Ratnagiri,Maharashtra,State,West,Beach,400,Moderate
+151,Velas Beach,Ratnagiri,Maharashtra,State,West,Beach,400,Moderate
+152,Tarkarli Beach,Malvan,Maharashtra,State,West,Beach,600,Moderate
+153,Sindhudurg Fort,Malvan,Maharashtra,State,West,Heritage,400,Moderate
+154,Shirdi Sai Baba Temple,Shirdi,Maharashtra,State,West,Religious,250,Budget
+155,Trimbakeshwar Temple,Nashik,Maharashtra,State,West,Religious,200,Budget
+156,Sula Vineyards,Nashik,Maharashtra,State,West,Culture & Experiences,800,Moderate
+157,Panchavati Ram Kund,Nashik,Maharashtra,State,West,Religious,150,Budget
+158,Igatpuri,Nashik,Maharashtra,State,West,Hill Station,600,Moderate
+159,Harihar Fort Trek,Nashik,Maharashtra,State,West,Adventure,500,Moderate
+160,Bhandardara,Ahmednagar,Maharashtra,State,West,Hill Station,600,Moderate
+161,Tadoba Andhari Tiger Reserve,Chandrapur,Maharashtra,State,West,Wildlife,2500,Premium
+162,Mahalaxmi Temple Kolhapur,Kolhapur,Maharashtra,State,West,Religious,150,Budget
+163,Panhala Fort,Kolhapur,Maharashtra,State,West,Heritage,250,Budget
+164,Lonar Crater Lake,Buldhana,Maharashtra,State,West,Nature,300,Budget
+165,Deekshabhoomi,Nagpur,Maharashtra,State,West,Religious,100,Budget
+166,Futala Lake,Nagpur,Maharashtra,State,West,Lakes & Rivers,150,Budget
+167,Pandharpur Vitthal Temple,Solapur,Maharashtra,State,West,Religious,150,Budget
+168,Chikhaldara,Amravati,Maharashtra,State,West,Hill Station,600,Moderate
+169,Hazur Sahib Gurudwara,Nanded,Maharashtra,State,West,Religious,100,Budget
+170,Baga Beach,North Goa,Goa,State,West,Beach,600,Moderate
+171,Calangute Beach,North Goa,Goa,State,West,Beach,500,Moderate
+172,Anjuna Beach,North Goa,Goa,State,West,Beach,500,Moderate
+173,Vagator Beach,North Goa,Goa,State,West,Beach,400,Moderate
+174,Arambol Beach,North Goa,Goa,State,West,Beach,400,Moderate
+175,Candolim Beach,North Goa,Goa,State,West,Beach,400,Moderate
+176,Morjim Beach,North Goa,Goa,State,West,Beach,400,Moderate
+177,Ashwem Beach,North Goa,Goa,State,West,Beach,400,Moderate
+178,Mandrem Beach,North Goa,Goa,State,West,Beach,400,Moderate
+179,Querim Beach,North Goa,Goa,State,West,Beach,350,Moderate
+180,Fort Aguada,North Goa,Goa,State,West,Heritage,200,Budget
+181,Chapora Fort,North Goa,Goa,State,West,Heritage,200,Budget
+182,Reis Magos Fort,North Goa,Goa,State,West,Heritage,250,Budget
+183,Anjuna Flea Market,North Goa,Goa,State,West,Market & Shopping,400,Moderate
+184,Saturday Night Market Arpora,North Goa,Goa,State,West,Market & Shopping,500,Moderate
+185,Basilica of Bom Jesus,Old Goa,Goa,State,West,Religious,150,Budget
+186,Se Cathedral,Old Goa,Goa,State,West,Religious,150,Budget
+187,Church of St. Cajetan,Old Goa,Goa,State,West,Religious,150,Budget
+188,Fontainhas Latin Quarter,Panaji,Goa,State,West,Heritage,200,Budget
+189,Our Lady of Immaculate Conception Church,Panaji,Goa,State,West,Religious,100,Budget
+190,Mandovi River Cruise,Panaji,Goa,State,West,Culture & Experiences,500,Moderate
+191,Dona Paula,Panaji,Goa,State,West,Nature,200,Budget
+192,Miramar Beach,Panaji,Goa,State,West,Beach,200,Budget
+193,Shri Mangeshi Temple,Ponda,Goa,State,West,Religious,200,Budget
+194,Shri Shantadurga Temple,Ponda,Goa,State,West,Religious,200,Budget
+195,Sahakari Spice Farm,Ponda,Goa,State,West,Culture & Experiences,500,Moderate
+196,Dudhsagar Falls,South Goa,Goa,State,West,Waterfall,1000,Moderate
+197,Palolem Beach,South Goa,Goa,State,West,Beach,500,Moderate
+198,Agonda Beach,South Goa,Goa,State,West,Beach,400,Moderate
+199,Colva Beach,South Goa,Goa,State,West,Beach,400,Moderate
+200,Benaulim Beach,South Goa,Goa,State,West,Beach,400,Moderate
+201,Butterfly Beach,South Goa,Goa,State,West,Beach,600,Moderate
+202,Cabo de Rama Fort,South Goa,Goa,State,West,Heritage,300,Budget
+203,Bhagwan Mahavir Wildlife Sanctuary,South Goa,Goa,State,West,Wildlife,300,Budget
+204,Cotigao Wildlife Sanctuary,South Goa,Goa,State,West,Wildlife,300,Budget
+205,Grande Island,South Goa,Goa,State,West,Island,1500,Premium
+206,Ancestral Goa Big Foot Museum,South Goa,Goa,State,West,Museum,300,Budget
+207,Statue of Unity,Kevadia,Gujarat,State,West,Heritage,600,Moderate
+208,Rann of Kutch White Desert (Dhordo),Kutch,Gujarat,State,West,Nature,600,Moderate
+209,Kalo Dungar,Kutch,Gujarat,State,West,Nature,300,Budget
+210,Dholavira,Kutch,Gujarat,State,West,Heritage,300,Budget
+211,Mandvi Beach,Kutch,Gujarat,State,West,Beach,300,Budget
+212,Vijay Vilas Palace,Kutch,Gujarat,State,West,Heritage,200,Budget
+213,Aina Mahal,Bhuj,Gujarat,State,West,Heritage,100,Budget
+214,Prag Mahal,Bhuj,Gujarat,State,West,Heritage,100,Budget
+215,Somnath Temple,Gir Somnath,Gujarat,State,West,Religious,200,Budget
+216,Gir National Park,Junagadh,Gujarat,State,West,Wildlife,1500,Premium
+217,Devalia Safari Park,Junagadh,Gujarat,State,West,Wildlife,500,Moderate
+218,Girnar Ropeway,Junagadh,Gujarat,State,West,Religious,800,Moderate
+219,Uparkot Fort,Junagadh,Gujarat,State,West,Heritage,200,Budget
+220,Dwarkadhish Temple Dwarka,Dwarka,Gujarat,State,West,Religious,150,Budget
+221,Bet Dwarka,Dwarka,Gujarat,State,West,Religious,300,Budget
+222,Nageshwar Jyotirlinga,Dwarka,Gujarat,State,West,Religious,200,Budget
+223,Shivrajpur Beach,Dwarka,Gujarat,State,West,Beach,300,Budget
+224,Sabarmati Ashram,Ahmedabad,Gujarat,State,West,Museum,100,Budget
+225,Adalaj Stepwell,Ahmedabad,Gujarat,State,West,Heritage,100,Budget
+226,Sidi Saiyyed Mosque,Ahmedabad,Gujarat,State,West,Religious,100,Budget
+227,Kankaria Lake,Ahmedabad,Gujarat,State,West,Lakes & Rivers,200,Budget
+228,Science City Ahmedabad,Ahmedabad,Gujarat,State,West,Museum,500,Moderate
+229,Calico Museum of Textiles,Ahmedabad,Gujarat,State,West,Museum,150,Budget
+230,Hutheesing Jain Temple,Ahmedabad,Gujarat,State,West,Religious,100,Budget
+231,Bhadra Fort,Ahmedabad,Gujarat,State,West,Heritage,100,Budget
+232,Law Garden Night Market,Ahmedabad,Gujarat,State,West,Market & Shopping,300,Budget
+233,Nal Sarovar Bird Sanctuary,Ahmedabad,Gujarat,State,West,Wildlife,400,Moderate
+234,Akshardham Gandhinagar,Gandhinagar,Gujarat,State,West,Religious,300,Budget
+235,Rani ki Vav,Patan,Gujarat,State,West,Heritage,150,Budget
+236,Modhera Sun Temple,Mehsana,Gujarat,State,West,Religious,150,Budget
+237,Thol Bird Sanctuary,Mehsana,Gujarat,State,West,Wildlife,200,Budget
+238,Champaner-Pavagadh Archaeological Park,Panchmahal,Gujarat,State,West,Heritage,300,Budget
+239,Laxmi Vilas Palace,Vadodara,Gujarat,State,West,Heritage,300,Budget
+240,Saputara,Dang,Gujarat,State,West,Hill Station,500,Moderate
+241,Gira Waterfall,Dang,Gujarat,State,West,Waterfall,150,Budget
+242,Palitana Jain Temples,Bhavnagar,Gujarat,State,West,Religious,250,Budget
+243,Velavadar Blackbuck National Park,Bhavnagar,Gujarat,State,West,Wildlife,800,Moderate
+244,Polo Forest,Sabarkantha,Gujarat,State,West,Nature,300,Budget
+245,Ambaji Temple,Banaskantha,Gujarat,State,West,Religious,200,Budget
+246,Marine National Park Narara,Jamnagar,Gujarat,State,West,Wildlife,500,Moderate
+247,Lakhota Lake,Jamnagar,Gujarat,State,West,Lakes & Rivers,150,Budget
+248,Tithal Beach,Valsad,Gujarat,State,West,Beach,200,Budget
+249,Dumas Beach,Surat,Gujarat,State,West,Beach,150,Budget
+250,Wild Ass Sanctuary Little Rann,Surendranagar,Gujarat,State,West,Wildlife,1200,Premium
+251,Kirti Mandir,Porbandar,Gujarat,State,West,Museum,100,Budget
+252,Khajuraho Western Group of Temples,Khajuraho,Madhya Pradesh,State,Central,Religious,250,Budget
+253,Panna National Park,Panna,Madhya Pradesh,State,Central,Wildlife,1500,Premium
+254,Raneh Falls,Chhatarpur,Madhya Pradesh,State,Central,Waterfall,300,Budget
+255,Orchha Fort,Orchha,Madhya Pradesh,State,Central,Heritage,200,Budget
+256,Chaturbhuj Temple,Orchha,Madhya Pradesh,State,Central,Religious,100,Budget
+257,Ram Raja Temple,Orchha,Madhya Pradesh,State,Central,Religious,100,Budget
+258,Gwalior Fort,Gwalior,Madhya Pradesh,State,Central,Heritage,200,Budget
+259,Jai Vilas Palace,Gwalior,Madhya Pradesh,State,Central,Heritage,300,Budget
+260,Sanchi Stupa,Raisen,Madhya Pradesh,State,Central,Heritage,150,Budget
+261,Bhimbetka Rock Shelters,Raisen,Madhya Pradesh,State,Central,Heritage,200,Budget
+262,Bhojpur Temple,Raisen,Madhya Pradesh,State,Central,Religious,150,Budget
+263,Upper Lake Bhopal,Bhopal,Madhya Pradesh,State,Central,Lakes & Rivers,200,Budget
+264,Taj-ul-Masajid,Bhopal,Madhya Pradesh,State,Central,Religious,100,Budget
+265,Van Vihar National Park,Bhopal,Madhya Pradesh,State,Central,Wildlife,200,Budget
+266,Tribal Museum Bhopal,Bhopal,Madhya Pradesh,State,Central,Museum,150,Budget
+267,Mahakaleshwar Jyotirlinga,Ujjain,Madhya Pradesh,State,Central,Religious,300,Budget
+268,Ram Ghat Ujjain,Ujjain,Madhya Pradesh,State,Central,Religious,100,Budget
+269,Omkareshwar Jyotirlinga,Khandwa,Madhya Pradesh,State,Central,Religious,200,Budget
+270,Hanuwantiya Island,Khandwa,Madhya Pradesh,State,Central,Island,500,Moderate
+271,Maheshwar Fort and Ghats,Khargone,Madhya Pradesh,State,Central,Heritage,200,Budget
+272,Jahaz Mahal,Mandu,Madhya Pradesh,State,Central,Heritage,200,Budget
+273,Rani Roopmati Pavilion,Mandu,Madhya Pradesh,State,Central,Heritage,100,Budget
+274,Rajwada Palace,Indore,Madhya Pradesh,State,Central,Heritage,100,Budget
+275,Sarafa Bazaar,Indore,Madhya Pradesh,State,Central,Market & Shopping,300,Budget
+276,Lal Bagh Palace,Indore,Madhya Pradesh,State,Central,Heritage,100,Budget
+277,Khajrana Ganesh Temple,Indore,Madhya Pradesh,State,Central,Religious,100,Budget
+278,Patalpani Waterfall,Indore,Madhya Pradesh,State,Central,Waterfall,200,Budget
+279,Bandhavgarh National Park,Umaria,Madhya Pradesh,State,Central,Wildlife,2000,Premium
+280,Kanha National Park,Mandla,Madhya Pradesh,State,Central,Wildlife,2000,Premium
+281,Pench National Park,Seoni,Madhya Pradesh,State,Central,Wildlife,1800,Premium
+282,Satpura National Park,Narmadapuram,Madhya Pradesh,State,Central,Wildlife,1800,Premium
+283,Tawa Dam,Narmadapuram,Madhya Pradesh,State,Central,Lakes & Rivers,400,Moderate
+284,Pachmarhi,Pachmarhi,Madhya Pradesh,State,Central,Hill Station,600,Moderate
+285,Bee Falls,Pachmarhi,Madhya Pradesh,State,Central,Waterfall,200,Budget
+286,Jata Shankar Cave,Pachmarhi,Madhya Pradesh,State,Central,Religious,200,Budget
+287,Dhuandhar Falls Bhedaghat,Jabalpur,Madhya Pradesh,State,Central,Waterfall,300,Budget
+288,Marble Rocks Boat Ride,Jabalpur,Madhya Pradesh,State,Central,Culture & Experiences,300,Budget
+289,Chausath Yogini Temple,Jabalpur,Madhya Pradesh,State,Central,Religious,100,Budget
+290,Amarkantak,Anuppur,Madhya Pradesh,State,Central,Religious,300,Budget
+291,Sati Anusuya Ashram,Satna,Madhya Pradesh,State,Central,Religious,200,Budget
+292,Gupt Godavari Caves,Satna,Madhya Pradesh,State,Central,Religious,200,Budget
+293,Sharda Devi Temple Maihar,Maihar,Madhya Pradesh,State,Central,Religious,300,Budget
+294,Datia Palace,Datia,Madhya Pradesh,State,Central,Heritage,150,Budget
+295,Madhav National Park,Shivpuri,Madhya Pradesh,State,Central,Wildlife,500,Moderate
+296,Chanderi Fort,Ashoknagar,Madhya Pradesh,State,Central,Heritage,150,Budget
+297,Udayagiri Caves Vidisha,Vidisha,Madhya Pradesh,State,Central,Heritage,100,Budget
+298,Kuno National Park,Sheopur,Madhya Pradesh,State,Central,Wildlife,2500,Premium
+299,Golden Temple,Amritsar,Punjab,State,North,Religious,100,Budget
+300,Jallianwala Bagh,Amritsar,Punjab,State,North,Heritage,100,Budget
+301,Wagah-Attari Border Ceremony,Amritsar,Punjab,State,North,Culture & Experiences,400,Moderate
+302,Partition Museum,Amritsar,Punjab,State,North,Museum,100,Budget
+303,Durgiana Temple,Amritsar,Punjab,State,North,Religious,100,Budget
+304,Gobindgarh Fort,Amritsar,Punjab,State,North,Heritage,300,Budget
+305,Ram Tirath Temple,Amritsar,Punjab,State,North,Religious,150,Budget
+306,Anandpur Sahib,Rupnagar,Punjab,State,North,Religious,200,Budget
+307,Virasat-e-Khalsa,Rupnagar,Punjab,State,North,Museum,100,Budget
+308,Qila Mubarak Patiala,Patiala,Punjab,State,North,Heritage,100,Budget
+309,Sheesh Mahal Patiala,Patiala,Punjab,State,North,Heritage,100,Budget
+310,Harike Wetland,Tarn Taran,Punjab,State,North,Wildlife,300,Budget
+311,Fatehgarh Sahib Gurudwara,Fatehgarh Sahib,Punjab,State,North,Religious,100,Budget
+312,Takht Sri Damdama Sahib,Bathinda,Punjab,State,North,Religious,100,Budget
+313,Qila Mubarak Bathinda,Bathinda,Punjab,State,North,Heritage,100,Budget
+314,Pushpa Gujral Science City,Kapurthala,Punjab,State,North,Museum,300,Budget
+315,Moorish Mosque Kapurthala,Kapurthala,Punjab,State,North,Religious,100,Budget
+316,Devi Talab Mandir,Jalandhar,Punjab,State,North,Religious,100,Budget
+317,Wonderland Jalandhar,Jalandhar,Punjab,State,North,Culture & Experiences,600,Moderate
+318,Ranjit Sagar Dam,Pathankot,Punjab,State,North,Lakes & Rivers,300,Budget
+319,Shahpur Kandi Fort,Pathankot,Punjab,State,North,Heritage,150,Budget
+320,Sultanpur National Park,Gurugram,Haryana,State,North,Wildlife,200,Budget
+321,Cyber Hub,Gurugram,Haryana,State,North,Market & Shopping,800,Moderate
+322,Damdama Lake,Gurugram,Haryana,State,North,Lakes & Rivers,400,Moderate
+323,Brahma Sarovar,Kurukshetra,Haryana,State,North,Religious,150,Budget
+324,Jyotisar,Kurukshetra,Haryana,State,North,Religious,200,Budget
+325,Kurukshetra Panorama and Science Centre,Kurukshetra,Haryana,State,North,Museum,100,Budget
+326,Sheikh Chilli's Tomb,Kurukshetra,Haryana,State,North,Heritage,100,Budget
+327,Morni Hills,Panchkula,Haryana,State,North,Hill Station,300,Budget
+328,Mata Mansa Devi Temple Panchkula,Panchkula,Haryana,State,North,Religious,100,Budget
+329,Surajkund,Faridabad,Haryana,State,North,Culture & Experiences,300,Budget
+330,Kalesar National Park,Yamunanagar,Haryana,State,North,Wildlife,300,Budget
+331,Panipat Museum,Panipat,Haryana,State,North,Museum,100,Budget
+332,Tilyar Lake,Rohtak,Haryana,State,North,Lakes & Rivers,150,Budget
+333,Firoz Shah Palace Complex,Hisar,Haryana,State,North,Heritage,100,Budget
+334,Agroha Dham,Hisar,Haryana,State,North,Religious,150,Budget
+335,Red Fort,New Delhi,Delhi,Union Territory,North,Heritage,200,Budget
+336,Qutub Minar,New Delhi,Delhi,Union Territory,North,Heritage,200,Budget
+337,India Gate,New Delhi,Delhi,Union Territory,North,Heritage,100,Budget
+338,Humayun's Tomb,New Delhi,Delhi,Union Territory,North,Heritage,200,Budget
+339,Lotus Temple,New Delhi,Delhi,Union Territory,North,Religious,100,Budget
+340,Akshardham Temple Delhi,New Delhi,Delhi,Union Territory,North,Religious,300,Budget
+341,Jama Masjid Delhi,New Delhi,Delhi,Union Territory,North,Religious,100,Budget
+342,Chandni Chowk,New Delhi,Delhi,Union Territory,North,Market & Shopping,400,Moderate
+343,Rashtrapati Bhavan,New Delhi,Delhi,Union Territory,North,Heritage,150,Budget
+344,Kartavya Path,New Delhi,Delhi,Union Territory,North,Heritage,100,Budget
+345,National Museum Delhi,New Delhi,Delhi,Union Territory,North,Museum,150,Budget
+346,Gurudwara Bangla Sahib,New Delhi,Delhi,Union Territory,North,Religious,100,Budget
+347,Hauz Khas Village,New Delhi,Delhi,Union Territory,North,Heritage,500,Moderate
+348,Agrasen ki Baoli,New Delhi,Delhi,Union Territory,North,Heritage,100,Budget
+349,Jantar Mantar Delhi,New Delhi,Delhi,Union Territory,North,Heritage,100,Budget
+350,Purana Qila,New Delhi,Delhi,Union Territory,North,Heritage,150,Budget
+351,Raj Ghat,New Delhi,Delhi,Union Territory,North,Heritage,100,Budget
+352,Safdarjung Tomb,New Delhi,Delhi,Union Territory,North,Heritage,100,Budget
+353,Mehrauli Archaeological Park,New Delhi,Delhi,Union Territory,North,Heritage,100,Budget
+354,Tughlaqabad Fort,New Delhi,Delhi,Union Territory,North,Heritage,100,Budget
+355,Nizamuddin Dargah,New Delhi,Delhi,Union Territory,North,Religious,100,Budget
+356,ISKCON Temple Delhi,New Delhi,Delhi,Union Territory,North,Religious,100,Budget
+357,Chhatarpur Temple,New Delhi,Delhi,Union Territory,North,Religious,100,Budget
+358,National Rail Museum,New Delhi,Delhi,Union Territory,North,Museum,150,Budget
+359,Pradhanmantri Sangrahalaya,New Delhi,Delhi,Union Territory,North,Museum,200,Budget
+360,Gandhi Smriti,New Delhi,Delhi,Union Territory,North,Museum,100,Budget
+361,National War Memorial,New Delhi,Delhi,Union Territory,North,Heritage,100,Budget
+362,Museum of Illusions Delhi,New Delhi,Delhi,Union Territory,North,Museum,700,Moderate
+363,National Zoological Park,New Delhi,Delhi,Union Territory,North,Wildlife,150,Budget
+364,Dilli Haat INA,New Delhi,Delhi,Union Territory,North,Market & Shopping,300,Budget
+365,Sarojini Nagar Market,New Delhi,Delhi,Union Territory,North,Market & Shopping,500,Moderate
+366,Connaught Place,New Delhi,Delhi,Union Territory,North,Market & Shopping,500,Moderate
+367,Majnu ka Tilla,New Delhi,Delhi,Union Territory,North,Market & Shopping,300,Budget
+368,Sukhna Lake,Chandigarh,Chandigarh,Union Territory,North,Lakes & Rivers,200,Budget
+369,Capitol Complex,Chandigarh,Chandigarh,Union Territory,North,Heritage,100,Budget
+370,Government Museum and Art Gallery,Chandigarh,Chandigarh,Union Territory,North,Museum,100,Budget
+371,Sector 17 Plaza,Chandigarh,Chandigarh,Union Territory,North,Market & Shopping,300,Budget
+372,Mall Road Shimla,Shimla,Himachal Pradesh,State,North,Hill Station,400,Moderate
+373,The Ridge Shimla,Shimla,Himachal Pradesh,State,North,Nature,200,Budget
+374,Jakhoo Temple,Shimla,Himachal Pradesh,State,North,Religious,200,Budget
+375,Kufri,Shimla,Himachal Pradesh,State,North,Hill Station,600,Moderate
+376,Christ Church Shimla,Shimla,Himachal Pradesh,State,North,Religious,100,Budget
+377,Viceregal Lodge,Shimla,Himachal Pradesh,State,North,Heritage,250,Budget
+378,Kalka-Shimla Toy Train,Shimla,Himachal Pradesh,State,North,Culture & Experiences,300,Budget
+379,Narkanda,Shimla,Himachal Pradesh,State,North,Hill Station,500,Moderate
+380,Chail,Solan,Himachal Pradesh,State,North,Hill Station,500,Moderate
+381,Kasauli,Solan,Himachal Pradesh,State,North,Hill Station,500,Moderate
+382,Solang Valley,Manali,Himachal Pradesh,State,North,Adventure,800,Moderate
+383,Atal Tunnel and Sissu,Manali,Himachal Pradesh,State,North,Nature,800,Moderate
+384,Rohtang Pass,Manali,Himachal Pradesh,State,North,Nature,1500,Premium
+385,Hadimba Temple,Manali,Himachal Pradesh,State,North,Religious,150,Budget
+386,Old Manali,Manali,Himachal Pradesh,State,North,Hill Station,500,Moderate
+387,Vashisht Hot Springs,Manali,Himachal Pradesh,State,North,Religious,150,Budget
+388,Jogini Falls,Manali,Himachal Pradesh,State,North,Waterfall,200,Budget
+389,Mall Road Manali,Manali,Himachal Pradesh,State,North,Market & Shopping,400,Moderate
+390,Kasol,Kullu,Himachal Pradesh,State,North,Hill Station,600,Moderate
+391,Manikaran Sahib,Kullu,Himachal Pradesh,State,North,Religious,200,Budget
+392,Kheerganga Trek,Kullu,Himachal Pradesh,State,North,Adventure,800,Moderate
+393,Tosh Village,Kullu,Himachal Pradesh,State,North,Hill Station,600,Moderate
+394,Great Himalayan National Park,Kullu,Himachal Pradesh,State,North,Wildlife,800,Moderate
+395,Kullu River Rafting,Kullu,Himachal Pradesh,State,North,Adventure,700,Moderate
+396,Naggar Castle,Kullu,Himachal Pradesh,State,North,Heritage,200,Budget
+397,Tirthan Valley,Kullu,Himachal Pradesh,State,North,Nature,500,Moderate
+398,Jibhi,Kullu,Himachal Pradesh,State,North,Hill Station,500,Moderate
+399,Jalori Pass and Shoja,Kullu,Himachal Pradesh,State,North,Nature,500,Moderate
+400,McLeod Ganj,Dharamshala,Himachal Pradesh,State,North,Hill Station,500,Moderate
+401,Tsuglagkhang (Dalai Lama Temple),Dharamshala,Himachal Pradesh,State,North,Religious,100,Budget
+402,Bhagsu Waterfall,Dharamshala,Himachal Pradesh,State,North,Waterfall,150,Budget
+403,Triund Trek,Dharamshala,Himachal Pradesh,State,North,Adventure,500,Moderate
+404,HPCA Cricket Stadium,Dharamshala,Himachal Pradesh,State,North,Heritage,150,Budget
+405,Bir Billing Paragliding,Kangra,Himachal Pradesh,State,North,Adventure,2500,Premium
+406,Kangra Fort,Kangra,Himachal Pradesh,State,North,Heritage,200,Budget
+407,Masroor Rock Cut Temple,Kangra,Himachal Pradesh,State,North,Religious,150,Budget
+408,Jwala Ji Temple,Kangra,Himachal Pradesh,State,North,Religious,150,Budget
+409,Chamunda Devi Temple,Kangra,Himachal Pradesh,State,North,Religious,150,Budget
+410,Pong Dam Lake,Kangra,Himachal Pradesh,State,North,Lakes & Rivers,300,Budget
+411,Palampur Tea Gardens,Palampur,Himachal Pradesh,State,North,Hill Station,300,Budget
+412,Dalhousie,Chamba,Himachal Pradesh,State,North,Hill Station,500,Moderate
+413,Khajjiar,Chamba,Himachal Pradesh,State,North,Hill Station,500,Moderate
+414,Chamba Chaugan and Laxmi Narayan Temple,Chamba,Himachal Pradesh,State,North,Religious,200,Budget
+415,Key Monastery,Lahaul and Spiti,Himachal Pradesh,State,North,Religious,600,Moderate
+416,Chandratal Lake,Lahaul and Spiti,Himachal Pradesh,State,North,Lakes & Rivers,1500,Premium
+417,Kaza,Lahaul and Spiti,Himachal Pradesh,State,North,Hill Station,800,Moderate
+418,Tabo Monastery,Lahaul and Spiti,Himachal Pradesh,State,North,Religious,400,Moderate
+419,Kalpa,Kinnaur,Himachal Pradesh,State,North,Hill Station,600,Moderate
+420,Sangla Valley and Chitkul,Kinnaur,Himachal Pradesh,State,North,Hill Station,700,Moderate
+421,Naina Devi Temple Bilaspur,Bilaspur,Himachal Pradesh,State,North,Religious,200,Budget
+422,Renuka Lake,Sirmaur,Himachal Pradesh,State,North,Lakes & Rivers,200,Budget
+423,Prashar Lake,Mandi,Himachal Pradesh,State,North,Lakes & Rivers,500,Moderate
+424,Rewalsar Lake,Mandi,Himachal Pradesh,State,North,Lakes & Rivers,200,Budget
+425,Barot Valley,Mandi,Himachal Pradesh,State,North,Nature,400,Moderate
+426,Har Ki Pauri,Haridwar,Uttarakhand,State,North,Religious,150,Budget
+427,Mansa Devi Temple Haridwar,Haridwar,Uttarakhand,State,North,Religious,250,Budget
+428,Chandi Devi Temple,Haridwar,Uttarakhand,State,North,Religious,250,Budget
+429,Rajaji National Park,Haridwar,Uttarakhand,State,North,Wildlife,1500,Premium
+430,Laxman Jhula,Rishikesh,Uttarakhand,State,North,Heritage,100,Budget
+431,Triveni Ghat Aarti,Rishikesh,Uttarakhand,State,North,Religious,100,Budget
+432,Parmarth Niketan Ganga Aarti,Rishikesh,Uttarakhand,State,North,Religious,100,Budget
+433,Rishikesh River Rafting,Rishikesh,Uttarakhand,State,North,Adventure,600,Moderate
+434,Rishikesh Bungee Jumping,Rishikesh,Uttarakhand,State,North,Adventure,3500,Premium
+435,Beatles Ashram,Rishikesh,Uttarakhand,State,North,Heritage,200,Budget
+436,Neer Garh Waterfall,Rishikesh,Uttarakhand,State,North,Waterfall,150,Budget
+437,Kunjapuri Temple,Tehri,Uttarakhand,State,North,Religious,300,Budget
+438,Dhanaulti,Tehri,Uttarakhand,State,North,Hill Station,400,Moderate
+439,Tehri Lake,Tehri,Uttarakhand,State,North,Lakes & Rivers,1000,Moderate
+440,Mall Road Mussoorie,Mussoorie,Uttarakhand,State,North,Hill Station,400,Moderate
+441,Kempty Falls,Mussoorie,Uttarakhand,State,North,Waterfall,250,Budget
+442,Gun Hill Mussoorie,Mussoorie,Uttarakhand,State,North,Nature,250,Budget
+443,Lal Tibba,Mussoorie,Uttarakhand,State,North,Nature,150,Budget
+444,George Everest Peak,Mussoorie,Uttarakhand,State,North,Nature,300,Budget
+445,Landour,Mussoorie,Uttarakhand,State,North,Hill Station,300,Budget
+446,Robber's Cave (Guchhupani),Dehradun,Uttarakhand,State,North,Nature,150,Budget
+447,Sahastradhara,Dehradun,Uttarakhand,State,North,Waterfall,200,Budget
+448,Forest Research Institute,Dehradun,Uttarakhand,State,North,Heritage,150,Budget
+449,Mindrolling Monastery,Dehradun,Uttarakhand,State,North,Religious,100,Budget
+450,Tapkeshwar Temple,Dehradun,Uttarakhand,State,North,Religious,100,Budget
+451,Naini Lake,Nainital,Uttarakhand,State,North,Lakes & Rivers,300,Budget
+452,Snow View Point,Nainital,Uttarakhand,State,North,Nature,300,Budget
+453,Naina Devi Temple Nainital,Nainital,Uttarakhand,State,North,Religious,100,Budget
+454,Bhimtal,Nainital,Uttarakhand,State,North,Lakes & Rivers,300,Budget
+455,Sattal,Nainital,Uttarakhand,State,North,Lakes & Rivers,300,Budget
+456,Mukteshwar,Nainital,Uttarakhand,State,North,Hill Station,500,Moderate
+457,Jim Corbett National Park,Ramnagar,Uttarakhand,State,North,Wildlife,2000,Premium
+458,Ranikhet,Almora,Uttarakhand,State,North,Hill Station,500,Moderate
+459,Kasar Devi Temple,Almora,Uttarakhand,State,North,Religious,200,Budget
+460,Jageshwar Dham,Almora,Uttarakhand,State,North,Religious,300,Budget
+461,Binsar Wildlife Sanctuary,Almora,Uttarakhand,State,North,Wildlife,500,Moderate
+462,Kausani,Bageshwar,Uttarakhand,State,North,Hill Station,500,Moderate
+463,Munsiyari,Pithoragarh,Uttarakhand,State,North,Hill Station,700,Moderate
+464,Patal Bhuvaneshwar,Pithoragarh,Uttarakhand,State,North,Religious,300,Budget
+465,Kedarnath Temple,Rudraprayag,Uttarakhand,State,North,Religious,1200,Premium
+466,Tungnath and Chandrashila Trek,Rudraprayag,Uttarakhand,State,North,Adventure,700,Moderate
+467,Chopta,Rudraprayag,Uttarakhand,State,North,Hill Station,500,Moderate
+468,Badrinath Temple,Chamoli,Uttarakhand,State,North,Religious,500,Moderate
+469,Mana Village,Chamoli,Uttarakhand,State,North,Heritage,300,Budget
+470,Valley of Flowers,Chamoli,Uttarakhand,State,North,Nature,1000,Moderate
+471,Hemkund Sahib,Chamoli,Uttarakhand,State,North,Religious,800,Moderate
+472,Auli,Chamoli,Uttarakhand,State,North,Hill Station,1500,Premium
+473,Gangotri Temple,Uttarkashi,Uttarakhand,State,North,Religious,500,Moderate
+474,Yamunotri Temple,Uttarkashi,Uttarakhand,State,North,Religious,700,Moderate
+475,Harsil Valley,Uttarkashi,Uttarakhand,State,North,Hill Station,600,Moderate
+476,Kedarkantha Trek,Uttarkashi,Uttarakhand,State,North,Adventure,6000,Premium
+477,Lansdowne,Pauri Garhwal,Uttarakhand,State,North,Hill Station,400,Moderate
+478,Abbott Mount,Champawat,Uttarakhand,State,North,Hill Station,400,Moderate
+479,Dal Lake Shikara Ride,Srinagar,Jammu and Kashmir,Union Territory,North,Lakes & Rivers,600,Moderate
+480,Pari Mahal,Srinagar,Jammu and Kashmir,Union Territory,North,Heritage,150,Budget
+481,Shankaracharya Temple,Srinagar,Jammu and Kashmir,Union Territory,North,Religious,200,Budget
+482,Hazratbal Shrine,Srinagar,Jammu and Kashmir,Union Territory,North,Religious,100,Budget
+483,Jama Masjid Srinagar,Srinagar,Jammu and Kashmir,Union Territory,North,Religious,100,Budget
+484,Gulmarg Gondola,Gulmarg,Jammu and Kashmir,Union Territory,North,Adventure,1200,Premium
+485,Gulmarg Meadows,Gulmarg,Jammu and Kashmir,Union Territory,North,Hill Station,800,Moderate
+486,Pahalgam,Pahalgam,Jammu and Kashmir,Union Territory,North,Hill Station,800,Moderate
+487,Betaab Valley,Pahalgam,Jammu and Kashmir,Union Territory,North,Nature,600,Moderate
+488,Aru Valley,Pahalgam,Jammu and Kashmir,Union Territory,North,Nature,600,Moderate
+489,Chandanwari,Pahalgam,Jammu and Kashmir,Union Territory,North,Nature,600,Moderate
+490,Sonamarg,Ganderbal,Jammu and Kashmir,Union Territory,North,Hill Station,800,Moderate
+491,Thajiwas Glacier,Ganderbal,Jammu and Kashmir,Union Territory,North,Nature,800,Moderate
+492,Doodhpathri,Budgam,Jammu and Kashmir,Union Territory,North,Nature,600,Moderate
+493,Yusmarg,Budgam,Jammu and Kashmir,Union Territory,North,Nature,500,Moderate
+494,Vaishno Devi Temple,Katra,Jammu and Kashmir,Union Territory,North,Religious,800,Moderate
+495,Patnitop,Udhampur,Jammu and Kashmir,Union Territory,North,Hill Station,500,Moderate
+496,Sanasar,Udhampur,Jammu and Kashmir,Union Territory,North,Adventure,500,Moderate
+497,Bahu Fort,Jammu,Jammu and Kashmir,Union Territory,North,Heritage,100,Budget
+498,Raghunath Temple,Jammu,Jammu and Kashmir,Union Territory,North,Religious,100,Budget
+499,Mubarak Mandi Palace,Jammu,Jammu and Kashmir,Union Territory,North,Heritage,100,Budget
+500,Shiv Khori Cave,Reasi,Jammu and Kashmir,Union Territory,North,Religious,500,Moderate
+501,Mansar Lake,Samba,Jammu and Kashmir,Union Territory,North,Lakes & Rivers,200,Budget
+502,Wular Lake,Bandipora,Jammu and Kashmir,Union Territory,North,Lakes & Rivers,400,Moderate
+503,Gurez Valley,Bandipora,Jammu and Kashmir,Union Territory,North,Nature,1500,Premium
+504,Amarnath Cave,Anantnag,Jammu and Kashmir,Union Territory,North,Religious,2000,Premium
+505,Verinag Spring,Anantnag,Jammu and Kashmir,Union Territory,North,Nature,150,Budget
+506,Martand Sun Temple,Anantnag,Jammu and Kashmir,Union Territory,North,Religious,150,Budget
+507,Bangus Valley,Kupwara,Jammu and Kashmir,Union Territory,North,Nature,1000,Moderate
+508,Pangong Lake,Leh,Ladakh,Union Territory,North,Lakes & Rivers,2500,Premium
+509,Nubra Valley,Leh,Ladakh,Union Territory,North,Nature,2500,Premium
+510,Khardung La,Leh,Ladakh,Union Territory,North,Nature,1000,Moderate
+511,Tso Moriri,Leh,Ladakh,Union Territory,North,Lakes & Rivers,3000,Premium
+512,Leh Palace,Leh,Ladakh,Union Territory,North,Heritage,100,Budget
+513,Shanti Stupa Leh,Leh,Ladakh,Union Territory,North,Religious,100,Budget
+514,Thiksey Monastery,Leh,Ladakh,Union Territory,North,Religious,200,Budget
+515,Hemis Monastery,Leh,Ladakh,Union Territory,North,Religious,300,Budget
+516,Magnetic Hill,Leh,Ladakh,Union Territory,North,Nature,600,Moderate
+517,Gurudwara Pathar Sahib,Leh,Ladakh,Union Territory,North,Religious,500,Moderate
+518,Indus-Zanskar Sangam,Leh,Ladakh,Union Territory,North,Nature,500,Moderate
+519,Lamayuru Monastery,Leh,Ladakh,Union Territory,North,Religious,1000,Moderate
+520,Alchi Monastery,Leh,Ladakh,Union Territory,North,Religious,800,Moderate
+521,Hall of Fame Museum,Leh,Ladakh,Union Territory,North,Museum,100,Budget
+522,Zanskar River Rafting,Leh,Ladakh,Union Territory,North,Adventure,1500,Premium
+523,Leh Main Bazaar,Leh,Ladakh,Union Territory,North,Market & Shopping,300,Budget
+524,Hunder Sand Dunes,Nubra,Ladakh,Union Territory,North,Nature,500,Moderate
+525,Diskit Monastery,Nubra,Ladakh,Union Territory,North,Religious,300,Budget
+526,Turtuk Village,Nubra,Ladakh,Union Territory,North,Heritage,1000,Moderate
+527,Kargil War Memorial (Drass),Kargil,Ladakh,Union Territory,North,Heritage,300,Budget
+528,Zanskar Valley,Kargil,Ladakh,Union Territory,North,Nature,3000,Premium
+529,Suru Valley,Kargil,Ladakh,Union Territory,North,Nature,1500,Premium
+530,Munnar Tea Gardens,Munnar,Kerala,State,South,Hill Station,700,Moderate
+531,Eravikulam National Park,Munnar,Kerala,State,South,Wildlife,400,Moderate
+532,Mattupetty Dam,Munnar,Kerala,State,South,Lakes & Rivers,300,Budget
+533,Top Station,Munnar,Kerala,State,South,Nature,300,Budget
+534,Echo Point Munnar,Munnar,Kerala,State,South,Nature,200,Budget
+535,Tata Tea Museum,Munnar,Kerala,State,South,Museum,250,Budget
+536,Attukal Waterfalls,Munnar,Kerala,State,South,Waterfall,200,Budget
+537,Alleppey Backwaters Shikara Ride,Alappuzha,Kerala,State,South,Lakes & Rivers,600,Moderate
+538,Alleppey Houseboat Day Cruise,Alappuzha,Kerala,State,South,Lakes & Rivers,1800,Premium
+539,Alappuzha Beach,Alappuzha,Kerala,State,South,Beach,200,Budget
+540,Marari Beach,Alappuzha,Kerala,State,South,Beach,250,Budget
+541,Kumarakom Bird Sanctuary,Kottayam,Kerala,State,South,Wildlife,300,Budget
+542,Vembanad Lake,Kottayam,Kerala,State,South,Lakes & Rivers,500,Moderate
+543,Fort Kochi,Kochi,Kerala,State,South,Heritage,300,Budget
+544,Chinese Fishing Nets,Kochi,Kerala,State,South,Heritage,150,Budget
+545,Mattancherry Palace,Kochi,Kerala,State,South,Heritage,150,Budget
+546,Paradesi Synagogue,Kochi,Kerala,State,South,Religious,150,Budget
+547,St. Francis Church,Kochi,Kerala,State,South,Religious,100,Budget
+548,Cherai Beach,Kochi,Kerala,State,South,Beach,250,Budget
+549,Kerala Folklore Museum,Kochi,Kerala,State,South,Museum,300,Budget
+550,Hill Palace Museum,Kochi,Kerala,State,South,Museum,200,Budget
+551,Periyar Tiger Reserve,Thekkady,Kerala,State,South,Wildlife,800,Moderate
+552,Thekkady Spice Plantation,Thekkady,Kerala,State,South,Culture & Experiences,400,Moderate
+553,Kovalam Beach,Thiruvananthapuram,Kerala,State,South,Beach,300,Budget
+554,Padmanabhaswamy Temple,Thiruvananthapuram,Kerala,State,South,Religious,200,Budget
+555,Napier Museum,Thiruvananthapuram,Kerala,State,South,Museum,150,Budget
+556,Poovar Island,Thiruvananthapuram,Kerala,State,South,Island,1000,Moderate
+557,Ponmudi,Thiruvananthapuram,Kerala,State,South,Hill Station,400,Moderate
+558,Varkala Beach,Varkala,Kerala,State,South,Beach,300,Budget
+559,Varkala Cliff,Varkala,Kerala,State,South,Nature,250,Budget
+560,Janardanaswamy Temple,Varkala,Kerala,State,South,Religious,100,Budget
+561,Ashtamudi Lake,Kollam,Kerala,State,South,Lakes & Rivers,600,Moderate
+562,Jatayu Earth's Center,Kollam,Kerala,State,South,Adventure,800,Moderate
+563,Athirappilly Falls,Thrissur,Kerala,State,South,Waterfall,300,Budget
+564,Vazhachal Falls,Thrissur,Kerala,State,South,Waterfall,250,Budget
+565,Guruvayur Temple,Thrissur,Kerala,State,South,Religious,200,Budget
+566,Vadakkunnathan Temple,Thrissur,Kerala,State,South,Religious,150,Budget
+567,Sabarimala Temple,Pathanamthitta,Kerala,State,South,Religious,500,Moderate
+568,Edakkal Caves,Wayanad,Kerala,State,South,Heritage,300,Budget
+569,Banasura Sagar Dam,Wayanad,Kerala,State,South,Lakes & Rivers,300,Budget
+570,Chembra Peak,Wayanad,Kerala,State,South,Adventure,700,Moderate
+571,Soochipara Falls,Wayanad,Kerala,State,South,Waterfall,250,Budget
+572,Pookode Lake,Wayanad,Kerala,State,South,Lakes & Rivers,250,Budget
+573,Muthanga Wildlife Sanctuary,Wayanad,Kerala,State,South,Wildlife,800,Moderate
+574,Kuruva Island,Wayanad,Kerala,State,South,Island,300,Budget
+575,Bekal Fort,Kasaragod,Kerala,State,South,Heritage,200,Budget
+576,Muzhappilangad Drive-in Beach,Kannur,Kerala,State,South,Beach,250,Budget
+577,Thalassery Fort,Kannur,Kerala,State,South,Heritage,150,Budget
+578,Kappad Beach,Kozhikode,Kerala,State,South,Beach,200,Budget
+579,Silent Valley National Park,Palakkad,Kerala,State,South,Wildlife,800,Moderate
+580,Palakkad Fort,Palakkad,Kerala,State,South,Heritage,100,Budget
+581,Nelliampathy,Palakkad,Kerala,State,South,Hill Station,500,Moderate
+582,Vagamon Meadows,Idukki,Kerala,State,South,Hill Station,500,Moderate
+583,Idukki Arch Dam,Idukki,Kerala,State,South,Lakes & Rivers,300,Budget
+584,Meenakshi Amman Temple,Madurai,Tamil Nadu,State,South,Religious,200,Budget
+585,Thirumalai Nayakkar Palace,Madurai,Tamil Nadu,State,South,Heritage,150,Budget
+586,Gandhi Memorial Museum Madurai,Madurai,Tamil Nadu,State,South,Museum,100,Budget
+587,Marina Beach,Chennai,Tamil Nadu,State,South,Beach,150,Budget
+588,Kapaleeshwarar Temple,Chennai,Tamil Nadu,State,South,Religious,150,Budget
+589,Fort St. George,Chennai,Tamil Nadu,State,South,Heritage,150,Budget
+590,San Thome Basilica,Chennai,Tamil Nadu,State,South,Religious,100,Budget
+591,Government Museum Chennai,Chennai,Tamil Nadu,State,South,Museum,150,Budget
+592,Elliot's Beach (Besant Nagar),Chennai,Tamil Nadu,State,South,Beach,200,Budget
+593,Guindy National Park,Chennai,Tamil Nadu,State,South,Wildlife,150,Budget
+594,DakshinaChitra,Chennai,Tamil Nadu,State,South,Museum,300,Budget
+595,Arignar Anna Zoological Park,Chennai,Tamil Nadu,State,South,Wildlife,250,Budget
+596,Shore Temple,Mahabalipuram,Tamil Nadu,State,South,Heritage,200,Budget
+597,Pancha Rathas,Mahabalipuram,Tamil Nadu,State,South,Heritage,150,Budget
+598,Arjuna's Penance,Mahabalipuram,Tamil Nadu,State,South,Heritage,100,Budget
+599,Krishna's Butter Ball,Mahabalipuram,Tamil Nadu,State,South,Heritage,100,Budget
+600,Brihadeeswarar Temple,Thanjavur,Tamil Nadu,State,South,Religious,150,Budget
+601,Thanjavur Maratha Palace,Thanjavur,Tamil Nadu,State,South,Heritage,150,Budget
+602,Airavatesvara Temple,Kumbakonam,Tamil Nadu,State,South,Religious,150,Budget
+603,Gangaikonda Cholapuram,Ariyalur,Tamil Nadu,State,South,Religious,150,Budget
+604,Sri Ranganathaswamy Temple,Tiruchirappalli,Tamil Nadu,State,South,Religious,200,Budget
+605,Rockfort Ucchi Pillayar Temple,Tiruchirappalli,Tamil Nadu,State,South,Religious,150,Budget
+606,Ramanathaswamy Temple,Rameswaram,Tamil Nadu,State,South,Religious,250,Budget
+607,Pamban Bridge,Rameswaram,Tamil Nadu,State,South,Nature,150,Budget
+608,Dhanushkodi,Rameswaram,Tamil Nadu,State,South,Beach,400,Moderate
+609,APJ Abdul Kalam Memorial,Rameswaram,Tamil Nadu,State,South,Museum,100,Budget
+610,Vivekananda Rock Memorial,Kanyakumari,Tamil Nadu,State,South,Heritage,250,Budget
+611,Thiruvalluvar Statue,Kanyakumari,Tamil Nadu,State,South,Heritage,150,Budget
+612,Kanyakumari Sunrise Point,Kanyakumari,Tamil Nadu,State,South,Nature,150,Budget
+613,Padmanabhapuram Palace,Kanyakumari,Tamil Nadu,State,South,Heritage,200,Budget
+614,Ooty Lake,Ooty,Tamil Nadu,State,South,Lakes & Rivers,300,Budget
+615,Doddabetta Peak,Ooty,Tamil Nadu,State,South,Nature,200,Budget
+616,Nilgiri Mountain Railway,Ooty,Tamil Nadu,State,South,Culture & Experiences,400,Moderate
+617,Pykara Falls and Lake,Ooty,Tamil Nadu,State,South,Waterfall,400,Moderate
+618,Avalanche Lake,Ooty,Tamil Nadu,State,South,Lakes & Rivers,600,Moderate
+619,Mudumalai National Park,Nilgiris,Tamil Nadu,State,South,Wildlife,800,Moderate
+620,Dolphin's Nose,Coonoor,Tamil Nadu,State,South,Nature,200,Budget
+621,Kodaikanal Lake,Kodaikanal,Tamil Nadu,State,South,Lakes & Rivers,400,Moderate
+622,Coaker's Walk,Kodaikanal,Tamil Nadu,State,South,Nature,150,Budget
+623,Pillar Rocks,Kodaikanal,Tamil Nadu,State,South,Nature,150,Budget
+624,Yercaud,Salem,Tamil Nadu,State,South,Hill Station,500,Moderate
+625,Hogenakkal Falls,Dharmapuri,Tamil Nadu,State,South,Waterfall,500,Moderate
+626,Courtallam Falls,Tenkasi,Tamil Nadu,State,South,Waterfall,250,Budget
+627,Kolli Hills,Namakkal,Tamil Nadu,State,South,Hill Station,500,Moderate
+628,Yelagiri,Vellore,Tamil Nadu,State,South,Hill Station,500,Moderate
+629,Vellore Fort,Vellore,Tamil Nadu,State,South,Heritage,150,Budget
+630,Sripuram Golden Temple,Vellore,Tamil Nadu,State,South,Religious,200,Budget
+631,Arunachaleswarar Temple,Tiruvannamalai,Tamil Nadu,State,South,Religious,150,Budget
+632,Ekambareswarar Temple,Kanchipuram,Tamil Nadu,State,South,Religious,150,Budget
+633,Kailasanathar Temple,Kanchipuram,Tamil Nadu,State,South,Religious,100,Budget
+634,Velankanni Church,Nagapattinam,Tamil Nadu,State,South,Religious,150,Budget
+635,Pichavaram Mangrove Forest,Chidambaram,Tamil Nadu,State,South,Nature,400,Moderate
+636,Nataraja Temple Chidambaram,Chidambaram,Tamil Nadu,State,South,Religious,150,Budget
+637,Palani Murugan Temple,Dindigul,Tamil Nadu,State,South,Religious,250,Budget
+638,Isha Yoga Center (Adiyogi),Coimbatore,Tamil Nadu,State,South,Religious,200,Budget
+639,Valparai,Coimbatore,Tamil Nadu,State,South,Hill Station,500,Moderate
+640,Topslip Anamalai Tiger Reserve,Pollachi,Tamil Nadu,State,South,Wildlife,500,Moderate
+641,Tranquebar Danish Fort,Mayiladuthurai,Tamil Nadu,State,South,Heritage,150,Budget
+642,Mysore Palace,Mysuru,Karnataka,State,South,Heritage,250,Budget
+643,Chamundi Hills,Mysuru,Karnataka,State,South,Religious,200,Budget
+644,Mysore Zoo,Mysuru,Karnataka,State,South,Wildlife,250,Budget
+645,St. Philomena's Church,Mysuru,Karnataka,State,South,Religious,100,Budget
+646,Nagarhole National Park,Mysuru,Karnataka,State,South,Wildlife,1200,Premium
+647,Srirangapatna Fort and Daria Daulat Bagh,Srirangapatna,Karnataka,State,South,Heritage,200,Budget
+648,Ranganathittu Bird Sanctuary,Srirangapatna,Karnataka,State,South,Wildlife,300,Budget
+649,Virupaksha Temple,Hampi,Karnataka,State,South,Religious,150,Budget
+650,Vittala Temple Stone Chariot,Hampi,Karnataka,State,South,Heritage,200,Budget
+651,Lotus Mahal,Hampi,Karnataka,State,South,Heritage,100,Budget
+652,Matanga Hill,Hampi,Karnataka,State,South,Nature,100,Budget
+653,Abbey Falls,Madikeri,Karnataka,State,South,Waterfall,200,Budget
+654,Raja's Seat,Madikeri,Karnataka,State,South,Nature,150,Budget
+655,Dubare Elephant Camp,Kodagu,Karnataka,State,South,Wildlife,500,Moderate
+656,Namdroling Monastery Bylakuppe,Kodagu,Karnataka,State,South,Religious,150,Budget
+657,Talakaveri,Kodagu,Karnataka,State,South,Religious,250,Budget
+658,Iruppu Falls,Kodagu,Karnataka,State,South,Waterfall,200,Budget
+659,Mullayanagiri,Chikkamagaluru,Karnataka,State,South,Adventure,300,Budget
+660,Baba Budangiri,Chikkamagaluru,Karnataka,State,South,Hill Station,300,Budget
+661,Hebbe Falls,Chikkamagaluru,Karnataka,State,South,Waterfall,600,Moderate
+662,Kudremukh National Park,Chikkamagaluru,Karnataka,State,South,Adventure,800,Moderate
+663,Kemmangundi,Chikkamagaluru,Karnataka,State,South,Hill Station,300,Budget
+664,Jog Falls,Shivamogga,Karnataka,State,South,Waterfall,200,Budget
+665,Agumbe,Shivamogga,Karnataka,State,South,Nature,300,Budget
+666,Gol Gumbaz,Vijayapura,Karnataka,State,South,Heritage,150,Budget
+667,Badami Cave Temples,Badami,Karnataka,State,South,Heritage,150,Budget
+668,Aihole Temples,Bagalkot,Karnataka,State,South,Heritage,100,Budget
+669,Pattadakal Temples,Bagalkot,Karnataka,State,South,Heritage,100,Budget
+670,Chennakeshava Temple Belur,Hassan,Karnataka,State,South,Religious,150,Budget
+671,Hoysaleswara Temple Halebidu,Hassan,Karnataka,State,South,Religious,150,Budget
+672,Shravanabelagola,Hassan,Karnataka,State,South,Religious,150,Budget
+673,Sakleshpur,Hassan,Karnataka,State,South,Hill Station,500,Moderate
+674,Bandipur National Park,Chamarajanagar,Karnataka,State,South,Wildlife,1200,Premium
+675,BR Hills,Chamarajanagar,Karnataka,State,South,Wildlife,800,Moderate
+676,Om Beach,Gokarna,Karnataka,State,South,Beach,300,Budget
+677,Kudle Beach,Gokarna,Karnataka,State,South,Beach,300,Budget
+678,Mahabaleshwar Temple Gokarna,Gokarna,Karnataka,State,South,Religious,150,Budget
+679,Murudeshwar Temple,Murudeshwar,Karnataka,State,South,Religious,200,Budget
+680,Netrani Island Scuba Diving,Murudeshwar,Karnataka,State,South,Adventure,3000,Premium
+681,Udupi Sri Krishna Temple,Udupi,Karnataka,State,South,Religious,150,Budget
+682,Malpe Beach,Udupi,Karnataka,State,South,Beach,200,Budget
+683,St. Mary's Island,Udupi,Karnataka,State,South,Island,500,Moderate
+684,Kollur Mookambika Temple,Udupi,Karnataka,State,South,Religious,200,Budget
+685,Panambur Beach,Mangaluru,Karnataka,State,South,Beach,200,Budget
+686,Dharmasthala Manjunatha Temple,Dakshina Kannada,Karnataka,State,South,Religious,150,Budget
+687,Kukke Subramanya Temple,Dakshina Kannada,Karnataka,State,South,Religious,200,Budget
+688,Dandeli River Rafting,Dandeli,Karnataka,State,South,Adventure,1500,Premium
+689,Bangalore Palace,Bengaluru,Karnataka,State,South,Heritage,400,Moderate
+690,Tipu Sultan's Summer Palace,Bengaluru,Karnataka,State,South,Heritage,100,Budget
+691,ISKCON Temple Bengaluru,Bengaluru,Karnataka,State,South,Religious,150,Budget
+692,Bannerghatta Biological Park,Bengaluru,Karnataka,State,South,Wildlife,500,Moderate
+693,Wonderla Bengaluru,Bengaluru,Karnataka,State,South,Culture & Experiences,1400,Premium
+694,Visvesvaraya Industrial and Technological Museum,Bengaluru,Karnataka,State,South,Museum,200,Budget
+695,Nandi Hills,Chikkaballapur,Karnataka,State,South,Nature,300,Budget
+696,Skandagiri Trek,Chikkaballapur,Karnataka,State,South,Adventure,600,Moderate
+697,Shivanasamudra Falls,Mandya,Karnataka,State,South,Waterfall,200,Budget
+698,Tirumala Venkateswara Temple,Tirupati,Andhra Pradesh,State,South,Religious,300,Budget
+699,Sri Kalahasti Temple,Tirupati,Andhra Pradesh,State,South,Religious,200,Budget
+700,Talakona Waterfall,Tirupati,Andhra Pradesh,State,South,Waterfall,250,Budget
+701,Pulicat Lake,Tirupati,Andhra Pradesh,State,South,Lakes & Rivers,300,Budget
+702,Nelapattu Bird Sanctuary,Tirupati,Andhra Pradesh,State,South,Wildlife,150,Budget
+703,Araku Valley,Visakhapatnam,Andhra Pradesh,State,South,Hill Station,600,Moderate
+704,Borra Caves,Visakhapatnam,Andhra Pradesh,State,South,Nature,250,Budget
+705,RK Beach,Visakhapatnam,Andhra Pradesh,State,South,Beach,150,Budget
+706,INS Kursura Submarine Museum,Visakhapatnam,Andhra Pradesh,State,South,Museum,150,Budget
+707,Rushikonda Beach,Visakhapatnam,Andhra Pradesh,State,South,Beach,250,Budget
+708,Yarada Beach,Visakhapatnam,Andhra Pradesh,State,South,Beach,200,Budget
+709,Simhachalam Temple,Visakhapatnam,Andhra Pradesh,State,South,Religious,200,Budget
+710,Indira Gandhi Zoological Park,Visakhapatnam,Andhra Pradesh,State,South,Wildlife,200,Budget
+711,Lambasingi,Visakhapatnam,Andhra Pradesh,State,South,Hill Station,400,Moderate
+712,Kanaka Durga Temple,Vijayawada,Andhra Pradesh,State,South,Religious,150,Budget
+713,Undavalli Caves,Vijayawada,Andhra Pradesh,State,South,Heritage,100,Budget
+714,Bhavani Island,Vijayawada,Andhra Pradesh,State,South,Island,300,Budget
+715,Prakasam Barrage,Vijayawada,Andhra Pradesh,State,South,Nature,100,Budget
+716,Kondapalli Fort,Vijayawada,Andhra Pradesh,State,South,Heritage,150,Budget
+717,Amaravati Stupa,Guntur,Andhra Pradesh,State,South,Heritage,150,Budget
+718,Srisailam Mallikarjuna Temple,Nandyal,Andhra Pradesh,State,South,Religious,300,Budget
+719,Belum Caves,Nandyal,Andhra Pradesh,State,South,Nature,250,Budget
+720,Mahanandi Temple,Nandyal,Andhra Pradesh,State,South,Religious,150,Budget
+721,Ahobilam Temple,Nandyal,Andhra Pradesh,State,South,Religious,300,Budget
+722,Lepakshi Temple,Sri Sathya Sai,Andhra Pradesh,State,South,Religious,150,Budget
+723,Prasanthi Nilayam Puttaparthi,Sri Sathya Sai,Andhra Pradesh,State,South,Religious,150,Budget
+724,Gandikota Fort and Canyon,Kadapa,Andhra Pradesh,State,South,Heritage,300,Budget
+725,Horsley Hills,Annamayya,Andhra Pradesh,State,South,Hill Station,400,Moderate
+726,Papikondalu Boat Ride,East Godavari,Andhra Pradesh,State,South,Culture & Experiences,1200,Premium
+727,Konaseema Backwaters,East Godavari,Andhra Pradesh,State,South,Lakes & Rivers,500,Moderate
+728,Annavaram Temple,Kakinada,Andhra Pradesh,State,South,Religious,150,Budget
+729,Coringa Wildlife Sanctuary,Kakinada,Andhra Pradesh,State,South,Wildlife,300,Budget
+730,Maredumilli,Alluri Sitharama Raju,Andhra Pradesh,State,South,Nature,500,Moderate
+731,Ethipothala Falls,Palnadu,Andhra Pradesh,State,South,Waterfall,200,Budget
+732,Suryalanka Beach,Bapatla,Andhra Pradesh,State,South,Beach,200,Budget
+733,Charminar,Hyderabad,Telangana,State,South,Heritage,150,Budget
+734,Golconda Fort,Hyderabad,Telangana,State,South,Heritage,250,Budget
+735,Chowmahalla Palace,Hyderabad,Telangana,State,South,Heritage,200,Budget
+736,Salar Jung Museum,Hyderabad,Telangana,State,South,Museum,150,Budget
+737,Hussain Sagar Lake,Hyderabad,Telangana,State,South,Lakes & Rivers,200,Budget
+738,Ramoji Film City,Hyderabad,Telangana,State,South,Culture & Experiences,1500,Premium
+739,Qutb Shahi Tombs,Hyderabad,Telangana,State,South,Heritage,150,Budget
+740,Birla Mandir Hyderabad,Hyderabad,Telangana,State,South,Religious,100,Budget
+741,Nehru Zoological Park,Hyderabad,Telangana,State,South,Wildlife,200,Budget
+742,Laad Bazaar,Hyderabad,Telangana,State,South,Market & Shopping,300,Budget
+743,Statue of Equality,Hyderabad,Telangana,State,South,Religious,250,Budget
+744,Shamirpet Lake,Medchal,Telangana,State,South,Lakes & Rivers,200,Budget
+745,Yadadri Lakshmi Narasimha Temple,Yadadri Bhuvanagiri,Telangana,State,South,Religious,250,Budget
+746,Bhongir Fort,Yadadri Bhuvanagiri,Telangana,State,South,Heritage,150,Budget
+747,Thousand Pillar Temple,Warangal,Telangana,State,South,Religious,100,Budget
+748,Warangal Fort,Warangal,Telangana,State,South,Heritage,100,Budget
+749,Pakhal Lake,Warangal,Telangana,State,South,Lakes & Rivers,200,Budget
+750,Ramappa Temple,Mulugu,Telangana,State,South,Religious,100,Budget
+751,Laknavaram Lake,Mulugu,Telangana,State,South,Lakes & Rivers,250,Budget
+752,Bhadrachalam Temple,Bhadradri Kothagudem,Telangana,State,South,Religious,200,Budget
+753,Kuntala Waterfall,Adilabad,Telangana,State,South,Waterfall,200,Budget
+754,Pochera Falls,Adilabad,Telangana,State,South,Waterfall,150,Budget
+755,Nagarjuna Sagar Dam,Nalgonda,Telangana,State,South,Lakes & Rivers,300,Budget
+756,Ananthagiri Hills,Vikarabad,Telangana,State,South,Hill Station,300,Budget
+757,Medak Cathedral,Medak,Telangana,State,South,Religious,100,Budget
+758,Basar Saraswati Temple,Nirmal,Telangana,State,South,Religious,150,Budget
+759,Promenade Beach,Puducherry,Puducherry,Union Territory,South,Beach,150,Budget
+760,Auroville Matrimandir,Auroville,Puducherry,Union Territory,South,Religious,200,Budget
+761,Paradise Beach,Puducherry,Puducherry,Union Territory,South,Beach,500,Moderate
+762,Sri Aurobindo Ashram,Puducherry,Puducherry,Union Territory,South,Religious,100,Budget
+763,French Quarter (White Town),Puducherry,Puducherry,Union Territory,South,Heritage,200,Budget
+764,Basilica of the Sacred Heart of Jesus,Puducherry,Puducherry,Union Territory,South,Religious,100,Budget
+765,Manakula Vinayagar Temple,Puducherry,Puducherry,Union Territory,South,Religious,100,Budget
+766,Serenity Beach,Puducherry,Puducherry,Union Territory,South,Beach,300,Budget
+767,Chunnambar Boat House,Puducherry,Puducherry,Union Territory,South,Culture & Experiences,400,Moderate
+768,Pondicherry Museum,Puducherry,Puducherry,Union Territory,South,Museum,100,Budget
+769,Ousteri Lake,Puducherry,Puducherry,Union Territory,South,Lakes & Rivers,200,Budget
+770,Karaikal Beach,Karaikal,Puducherry,Union Territory,South,Beach,150,Budget
+771,Mahe Riverside Walkway,Mahe,Puducherry,Union Territory,South,Nature,150,Budget
+772,Cellular Jail,Port Blair,Andaman and Nicobar Islands,Union Territory,South,Heritage,300,Budget
+773,Ross Island (Netaji Subhas Chandra Bose Dweep),Port Blair,Andaman and Nicobar Islands,Union Territory,South,Island,600,Moderate
+774,North Bay Island,Port Blair,Andaman and Nicobar Islands,Union Territory,South,Island,1200,Premium
+775,Corbyn's Cove Beach,Port Blair,Andaman and Nicobar Islands,Union Territory,South,Beach,200,Budget
+776,Chidiya Tapu,Port Blair,Andaman and Nicobar Islands,Union Territory,South,Nature,400,Moderate
+777,Samudrika Naval Marine Museum,Port Blair,Andaman and Nicobar Islands,Union Territory,South,Museum,100,Budget
+778,Mount Harriet National Park,Port Blair,Andaman and Nicobar Islands,Union Territory,South,Adventure,300,Budget
+779,Radhanagar Beach,Havelock Island,Andaman and Nicobar Islands,Union Territory,South,Beach,500,Moderate
+780,Elephant Beach,Havelock Island,Andaman and Nicobar Islands,Union Territory,South,Beach,1500,Premium
+781,Kalapathar Beach,Havelock Island,Andaman and Nicobar Islands,Union Territory,South,Beach,300,Budget
+782,Scuba Diving Havelock,Havelock Island,Andaman and Nicobar Islands,Union Territory,South,Adventure,3500,Premium
+783,Bharatpur Beach,Neil Island,Andaman and Nicobar Islands,Union Territory,South,Beach,500,Moderate
+784,Laxmanpur Beach,Neil Island,Andaman and Nicobar Islands,Union Territory,South,Beach,300,Budget
+785,Natural Rock Bridge,Neil Island,Andaman and Nicobar Islands,Union Territory,South,Nature,200,Budget
+786,Baratang Limestone Caves,Baratang,Andaman and Nicobar Islands,Union Territory,South,Nature,1500,Premium
+787,Ross and Smith Islands,Diglipur,Andaman and Nicobar Islands,Union Territory,South,Island,1000,Moderate
+788,Saddle Peak,Diglipur,Andaman and Nicobar Islands,Union Territory,South,Adventure,500,Moderate
+789,Butler Bay Beach,Little Andaman,Andaman and Nicobar Islands,Union Territory,South,Beach,1000,Moderate
+790,Agatti Island,Agatti,Lakshadweep,Union Territory,South,Island,3000,Premium
+791,Bangaram Island,Bangaram,Lakshadweep,Union Territory,South,Island,5000,Premium
+792,Kavaratti Island,Kavaratti,Lakshadweep,Union Territory,South,Island,3000,Premium
+793,Minicoy Island,Minicoy,Lakshadweep,Union Territory,South,Island,3000,Premium
+794,Kadmat Island,Kadmat,Lakshadweep,Union Territory,South,Island,4000,Premium
+795,Naida Caves,Diu,Dadra and Nagar Haveli and Daman and Diu,Union Territory,West,Nature,200,Budget
+796,Diu Fort,Diu,Dadra and Nagar Haveli and Daman and Diu,Union Territory,West,Heritage,100,Budget
+797,Nagoa Beach,Diu,Dadra and Nagar Haveli and Daman and Diu,Union Territory,West,Beach,200,Budget
+798,St. Paul's Church Diu,Diu,Dadra and Nagar Haveli and Daman and Diu,Union Territory,West,Religious,100,Budget
+799,Gangeshwar Temple,Diu,Dadra and Nagar Haveli and Daman and Diu,Union Territory,West,Religious,100,Budget
+800,Devka Beach,Daman,Dadra and Nagar Haveli and Daman and Diu,Union Territory,West,Beach,150,Budget
+801,Moti Daman Fort,Daman,Dadra and Nagar Haveli and Daman and Diu,Union Territory,West,Heritage,100,Budget
+802,Jampore Beach,Daman,Dadra and Nagar Haveli and Daman and Diu,Union Territory,West,Beach,150,Budget
+803,Dudhni Lake,Silvassa,Dadra and Nagar Haveli and Daman and Diu,Union Territory,West,Lakes & Rivers,300,Budget
+804,Tribal Cultural Museum Silvassa,Silvassa,Dadra and Nagar Haveli and Daman and Diu,Union Territory,West,Museum,100,Budget
+805,Victoria Memorial,Kolkata,West Bengal,State,East,Heritage,200,Budget
+806,Howrah Bridge,Kolkata,West Bengal,State,East,Heritage,100,Budget
+807,Dakshineswar Kali Temple,Kolkata,West Bengal,State,East,Religious,150,Budget
+808,Kalighat Kali Temple,Kolkata,West Bengal,State,East,Religious,150,Budget
+809,Indian Museum Kolkata,Kolkata,West Bengal,State,East,Museum,150,Budget
+810,Science City Kolkata,Kolkata,West Bengal,State,East,Museum,300,Budget
+811,Prinsep Ghat,Kolkata,West Bengal,State,East,Nature,100,Budget
+812,Marble Palace,Kolkata,West Bengal,State,East,Heritage,100,Budget
+813,St. Paul's Cathedral Kolkata,Kolkata,West Bengal,State,East,Religious,100,Budget
+814,Park Street,Kolkata,West Bengal,State,East,Market & Shopping,500,Moderate
+815,New Market Kolkata,Kolkata,West Bengal,State,East,Market & Shopping,300,Budget
+816,Kumartuli,Kolkata,West Bengal,State,East,Heritage,100,Budget
+817,Belur Math,Howrah,West Bengal,State,East,Religious,150,Budget
+818,Tiger Hill Sunrise,Darjeeling,West Bengal,State,East,Nature,500,Moderate
+819,Darjeeling Himalayan Railway Joy Ride,Darjeeling,West Bengal,State,East,Culture & Experiences,1600,Premium
+820,Batasia Loop,Darjeeling,West Bengal,State,East,Nature,150,Budget
+821,Padmaja Naidu Himalayan Zoological Park,Darjeeling,West Bengal,State,East,Wildlife,200,Budget
+822,Happy Valley Tea Estate,Darjeeling,West Bengal,State,East,Culture & Experiences,200,Budget
+823,Darjeeling Ropeway,Darjeeling,West Bengal,State,East,Culture & Experiences,300,Budget
+824,Ghoom Monastery,Darjeeling,West Bengal,State,East,Religious,100,Budget
+825,Japanese Peace Pagoda Darjeeling,Darjeeling,West Bengal,State,East,Religious,100,Budget
+826,Sandakphu Trek,Darjeeling,West Bengal,State,East,Adventure,4000,Premium
+827,Mirik Lake,Darjeeling,West Bengal,State,East,Lakes & Rivers,300,Budget
+828,Kalimpong,Kalimpong,West Bengal,State,East,Hill Station,500,Moderate
+829,Lava and Lolegaon,Kalimpong,West Bengal,State,East,Hill Station,600,Moderate
+830,Sundarbans National Park,South 24 Parganas,West Bengal,State,East,Wildlife,2000,Premium
+831,Gangasagar,South 24 Parganas,West Bengal,State,East,Religious,500,Moderate
+832,Bakkhali Beach,South 24 Parganas,West Bengal,State,East,Beach,300,Budget
+833,Digha Beach,Purba Medinipur,West Bengal,State,East,Beach,300,Budget
+834,Mandarmani Beach,Purba Medinipur,West Bengal,State,East,Beach,400,Moderate
+835,Shantiniketan,Birbhum,West Bengal,State,East,Heritage,300,Budget
+836,Tarapith Temple,Birbhum,West Bengal,State,East,Religious,150,Budget
+837,Bishnupur Terracotta Temples,Bankura,West Bengal,State,East,Religious,200,Budget
+838,Hazarduari Palace,Murshidabad,West Bengal,State,East,Heritage,200,Budget
+839,ISKCON Mayapur,Nadia,West Bengal,State,East,Religious,150,Budget
+840,Gorumara National Park,Jalpaiguri,West Bengal,State,East,Wildlife,1500,Premium
+841,Jaldapara National Park,Alipurduar,West Bengal,State,East,Wildlife,1500,Premium
+842,Buxa Tiger Reserve,Alipurduar,West Bengal,State,East,Wildlife,1000,Moderate
+843,Ayodhya Hills,Purulia,West Bengal,State,East,Hill Station,400,Moderate
+844,Cooch Behar Palace,Cooch Behar,West Bengal,State,East,Heritage,100,Budget
+845,Jagannath Temple Puri,Puri,Odisha,State,East,Religious,150,Budget
+846,Puri Beach,Puri,Odisha,State,East,Beach,150,Budget
+847,Chilika Lake Boat Ride,Puri,Odisha,State,East,Lakes & Rivers,600,Moderate
+848,Raghurajpur Artist Village,Puri,Odisha,State,East,Culture & Experiences,150,Budget
+849,Pipili Applique Village,Puri,Odisha,State,East,Market & Shopping,200,Budget
+850,Konark Sun Temple,Konark,Odisha,State,East,Religious,200,Budget
+851,Chandrabhaga Beach,Konark,Odisha,State,East,Beach,150,Budget
+852,Lingaraj Temple,Bhubaneswar,Odisha,State,East,Religious,100,Budget
+853,Mukteshwar Temple,Bhubaneswar,Odisha,State,East,Religious,100,Budget
+854,Udayagiri and Khandagiri Caves,Bhubaneswar,Odisha,State,East,Heritage,150,Budget
+855,Dhauli Shanti Stupa,Bhubaneswar,Odisha,State,East,Heritage,150,Budget
+856,Nandankanan Zoological Park,Bhubaneswar,Odisha,State,East,Wildlife,300,Budget
+857,Odisha State Museum,Bhubaneswar,Odisha,State,East,Museum,100,Budget
+858,Ekamra Haat,Bhubaneswar,Odisha,State,East,Market & Shopping,200,Budget
+859,Barabati Fort,Cuttack,Odisha,State,East,Heritage,100,Budget
+860,Simlipal National Park,Mayurbhanj,Odisha,State,East,Wildlife,1500,Premium
+861,Bhitarkanika National Park,Kendrapara,Odisha,State,East,Wildlife,1000,Moderate
+862,Gahirmatha Beach,Kendrapara,Odisha,State,East,Beach,500,Moderate
+863,Gopalpur Beach,Ganjam,Odisha,State,East,Beach,200,Budget
+864,Taptapani Hot Spring,Ganjam,Odisha,State,East,Nature,200,Budget
+865,Tara Tarini Temple,Ganjam,Odisha,State,East,Religious,200,Budget
+866,Daringbadi,Kandhamal,Odisha,State,East,Hill Station,400,Moderate
+867,Ratnagiri-Udayagiri-Lalitgiri Buddhist Sites,Jajpur,Odisha,State,East,Heritage,200,Budget
+868,Hirakud Dam,Sambalpur,Odisha,State,East,Lakes & Rivers,200,Budget
+869,Samaleswari Temple,Sambalpur,Odisha,State,East,Religious,100,Budget
+870,Debrigarh Wildlife Sanctuary,Bargarh,Odisha,State,East,Wildlife,800,Moderate
+871,Satkosia Gorge,Angul,Odisha,State,East,Nature,800,Moderate
+872,Duduma Waterfall,Koraput,Odisha,State,East,Waterfall,300,Budget
+873,Deomali Peak,Koraput,Odisha,State,East,Adventure,400,Moderate
+874,Chandipur Beach,Balasore,Odisha,State,East,Beach,200,Budget
+875,Talsari Beach,Balasore,Odisha,State,East,Beach,200,Budget
+876,Harishankar Temple,Balangir,Odisha,State,East,Religious,150,Budget
+877,Khandadhar Waterfall,Sundargarh,Odisha,State,East,Waterfall,300,Budget
+878,Maa Tarini Temple Ghatagaon,Keonjhar,Odisha,State,East,Religious,150,Budget
+879,Sanaghagara Waterfall,Keonjhar,Odisha,State,East,Waterfall,150,Budget
+880,Mahabodhi Temple,Bodh Gaya,Bihar,State,East,Religious,150,Budget
+881,Great Buddha Statue,Bodh Gaya,Bihar,State,East,Religious,100,Budget
+882,Vishnupad Temple,Gaya,Bihar,State,East,Religious,150,Budget
+883,Nalanda Mahavihara Ruins,Nalanda,Bihar,State,East,Heritage,150,Budget
+884,Nalanda Archaeological Museum,Nalanda,Bihar,State,East,Museum,100,Budget
+885,Pawapuri Jal Mandir,Nalanda,Bihar,State,East,Religious,150,Budget
+886,Vishwa Shanti Stupa Rajgir,Rajgir,Bihar,State,East,Religious,250,Budget
+887,Rajgir Glass Bridge Nature Safari,Rajgir,Bihar,State,East,Adventure,300,Budget
+888,Rajgir Hot Springs,Rajgir,Bihar,State,East,Nature,100,Budget
+889,Vaishali Ashokan Pillar,Vaishali,Bihar,State,East,Heritage,150,Budget
+890,Kesaria Stupa,East Champaran,Bihar,State,East,Heritage,200,Budget
+891,Valmiki Tiger Reserve,West Champaran,Bihar,State,East,Wildlife,1500,Premium
+892,Golghar,Patna,Bihar,State,East,Heritage,100,Budget
+893,Takht Sri Harmandir Patna Sahib,Patna,Bihar,State,East,Religious,100,Budget
+894,Bihar Museum,Patna,Bihar,State,East,Museum,200,Budget
+895,Sher Shah Suri Tomb,Sasaram,Bihar,State,East,Heritage,150,Budget
+896,Rohtasgarh Fort,Rohtas,Bihar,State,East,Heritage,300,Budget
+897,Tutla Bhawani Waterfall,Rohtas,Bihar,State,East,Waterfall,200,Budget
+898,Vikramshila Ruins,Bhagalpur,Bihar,State,East,Heritage,200,Budget
+899,Barabar Caves,Jehanabad,Bihar,State,East,Heritage,300,Budget
+900,Kakolat Falls,Nawada,Bihar,State,East,Waterfall,200,Budget
+901,Janaki Mandir Sitamarhi,Sitamarhi,Bihar,State,East,Religious,150,Budget
+902,Deo Sun Temple,Aurangabad (Bihar),Bihar,State,East,Religious,150,Budget
+903,Munger Fort,Munger,Bihar,State,East,Heritage,150,Budget
+904,Hundru Falls,Ranchi,Jharkhand,State,East,Waterfall,250,Budget
+905,Dassam Falls,Ranchi,Jharkhand,State,East,Waterfall,250,Budget
+906,Jonha Falls,Ranchi,Jharkhand,State,East,Waterfall,200,Budget
+907,Pahari Mandir,Ranchi,Jharkhand,State,East,Religious,100,Budget
+908,Jagannath Temple Ranchi,Ranchi,Jharkhand,State,East,Religious,100,Budget
+909,Patratu Valley,Ramgarh,Jharkhand,State,East,Nature,300,Budget
+910,Rajrappa Temple,Ramgarh,Jharkhand,State,East,Religious,150,Budget
+911,Betla National Park,Latehar,Jharkhand,State,East,Wildlife,1000,Moderate
+912,Netarhat,Latehar,Jharkhand,State,East,Hill Station,400,Moderate
+913,Lodh Falls,Latehar,Jharkhand,State,East,Waterfall,200,Budget
+914,Baidyanath Dham,Deoghar,Jharkhand,State,East,Religious,200,Budget
+915,Trikut Pahar,Deoghar,Jharkhand,State,East,Adventure,300,Budget
+916,Parasnath Hill (Shikharji),Giridih,Jharkhand,State,East,Religious,400,Moderate
+917,Dalma Wildlife Sanctuary,Jamshedpur,Jharkhand,State,East,Wildlife,300,Budget
+918,Chitrakote Falls,Bastar,Chhattisgarh,State,Central,Waterfall,200,Budget
+919,Tirathgarh Falls,Bastar,Chhattisgarh,State,Central,Waterfall,200,Budget
+920,Kanger Valley National Park,Bastar,Chhattisgarh,State,Central,Wildlife,500,Moderate
+921,Kutumsar Caves,Bastar,Chhattisgarh,State,Central,Nature,300,Budget
+922,Danteshwari Temple,Dantewada,Chhattisgarh,State,Central,Religious,150,Budget
+923,Barnawapara Wildlife Sanctuary,Mahasamund,Chhattisgarh,State,Central,Wildlife,1000,Moderate
+924,Sirpur Laxman Temple,Mahasamund,Chhattisgarh,State,Central,Religious,150,Budget
+925,Bhoramdeo Temple,Kabirdham,Chhattisgarh,State,Central,Religious,150,Budget
+926,Mainpat,Surguja,Chhattisgarh,State,Central,Hill Station,400,Moderate
+927,Achanakmar Tiger Reserve,Mungeli,Chhattisgarh,State,Central,Wildlife,1000,Moderate
+928,Rajim Triveni Sangam,Gariaband,Chhattisgarh,State,Central,Religious,150,Budget
+929,Jatmai Ghatarani Falls,Gariaband,Chhattisgarh,State,Central,Waterfall,200,Budget
+930,Maa Bamleshwari Temple,Dongargarh,Chhattisgarh,State,Central,Religious,200,Budget
+931,Purkhouti Muktangan,Raipur,Chhattisgarh,State,Central,Museum,100,Budget
+932,Mahamaya Temple Ratanpur,Bilaspur,Chhattisgarh,State,Central,Religious,150,Budget
+933,Kaziranga National Park,Golaghat,Assam,State,North-East,Wildlife,2000,Premium
+934,Kamakhya Temple,Guwahati,Assam,State,North-East,Religious,150,Budget
+935,Umananda Temple,Guwahati,Assam,State,North-East,Religious,150,Budget
+936,Brahmaputra River Cruise,Guwahati,Assam,State,North-East,Culture & Experiences,500,Moderate
+937,Assam State Zoo,Guwahati,Assam,State,North-East,Wildlife,150,Budget
+938,Srimanta Sankaradeva Kalakshetra,Guwahati,Assam,State,North-East,Museum,100,Budget
+939,Navagraha Temple,Guwahati,Assam,State,North-East,Religious,100,Budget
+940,Basistha Temple,Guwahati,Assam,State,North-East,Religious,100,Budget
+941,Deepor Beel,Guwahati,Assam,State,North-East,Wildlife,200,Budget
+942,Pobitora Wildlife Sanctuary,Morigaon,Assam,State,North-East,Wildlife,1200,Premium
+943,Manas National Park,Baksa,Assam,State,North-East,Wildlife,1500,Premium
+944,Majuli Island,Majuli,Assam,State,North-East,Island,400,Moderate
+945,Rang Ghar,Sivasagar,Assam,State,North-East,Heritage,100,Budget
+946,Talatal Ghar,Sivasagar,Assam,State,North-East,Heritage,100,Budget
+947,Sivadol Temple,Sivasagar,Assam,State,North-East,Religious,100,Budget
+948,Charaideo Moidams,Charaideo,Assam,State,North-East,Heritage,200,Budget
+949,Dibru-Saikhowa National Park,Tinsukia,Assam,State,North-East,Wildlife,1000,Moderate
+950,Digboi War Cemetery,Tinsukia,Assam,State,North-East,Heritage,100,Budget
+951,Nameri National Park,Sonitpur,Assam,State,North-East,Wildlife,800,Moderate
+952,Agnigarh,Tezpur,Assam,State,North-East,Heritage,100,Budget
+953,Haflong,Dima Hasao,Assam,State,North-East,Hill Station,500,Moderate
+954,Hajo Temples,Kamrup,Assam,State,North-East,Religious,150,Budget
+955,Madan Kamdev,Kamrup,Assam,State,North-East,Heritage,100,Budget
+956,Chandubi Lake,Kamrup,Assam,State,North-East,Lakes & Rivers,200,Budget
+957,Orang National Park,Darrang,Assam,State,North-East,Wildlife,800,Moderate
+958,Tea Garden Tour Jorhat,Jorhat,Assam,State,North-East,Culture & Experiences,300,Budget
+959,Hoollongapar Gibbon Sanctuary,Jorhat,Assam,State,North-East,Wildlife,300,Budget
+960,Double Decker Living Root Bridge,Cherrapunji,Meghalaya,State,North-East,Adventure,300,Budget
+961,Nongriat Rainbow Falls,Cherrapunji,Meghalaya,State,North-East,Adventure,400,Moderate
+962,Nohkalikai Falls,Cherrapunji,Meghalaya,State,North-East,Waterfall,200,Budget
+963,Seven Sisters Falls,Cherrapunji,Meghalaya,State,North-East,Waterfall,150,Budget
+964,Wei Sawdong Falls,Cherrapunji,Meghalaya,State,North-East,Waterfall,150,Budget
+965,Mawsmai Cave,Cherrapunji,Meghalaya,State,North-East,Nature,150,Budget
+966,Arwah Cave,Cherrapunji,Meghalaya,State,North-East,Nature,150,Budget
+967,Umngot River Dawki,West Jaintia Hills,Meghalaya,State,North-East,Lakes & Rivers,800,Moderate
+968,Krang Suri Falls,West Jaintia Hills,Meghalaya,State,North-East,Waterfall,200,Budget
+969,Shnongpdeng,West Jaintia Hills,Meghalaya,State,North-East,Adventure,800,Moderate
+970,Mawlynnong Village,East Khasi Hills,Meghalaya,State,North-East,Heritage,300,Budget
+971,Mawphlang Sacred Forest,East Khasi Hills,Meghalaya,State,North-East,Nature,300,Budget
+972,Mawsynram,East Khasi Hills,Meghalaya,State,North-East,Nature,300,Budget
+973,Shillong Peak,Shillong,Meghalaya,State,North-East,Nature,150,Budget
+974,Elephant Falls,Shillong,Meghalaya,State,North-East,Waterfall,150,Budget
+975,Ward's Lake,Shillong,Meghalaya,State,North-East,Lakes & Rivers,100,Budget
+976,Don Bosco Museum,Shillong,Meghalaya,State,North-East,Museum,200,Budget
+977,Police Bazaar,Shillong,Meghalaya,State,North-East,Market & Shopping,300,Budget
+978,Laitlum Canyons,Shillong,Meghalaya,State,North-East,Nature,400,Moderate
+979,Umiam Lake,Ri-Bhoi,Meghalaya,State,North-East,Lakes & Rivers,400,Moderate
+980,Siju Cave,South Garo Hills,Meghalaya,State,North-East,Nature,300,Budget
+981,Nokrek National Park,West Garo Hills,Meghalaya,State,North-East,Wildlife,500,Moderate
+982,Tsomgo Lake,Gangtok,Sikkim,State,North-East,Lakes & Rivers,1200,Premium
+983,Nathu La Pass,Gangtok,Sikkim,State,North-East,Nature,1800,Premium
+984,Baba Harbhajan Singh Mandir,Gangtok,Sikkim,State,North-East,Religious,1000,Moderate
+985,MG Marg,Gangtok,Sikkim,State,North-East,Market & Shopping,300,Budget
+986,Rumtek Monastery,Gangtok,Sikkim,State,North-East,Religious,200,Budget
+987,Enchey Monastery,Gangtok,Sikkim,State,North-East,Religious,100,Budget
+988,Gangtok Ropeway,Gangtok,Sikkim,State,North-East,Culture & Experiences,250,Budget
+989,Namgyal Institute of Tibetology,Gangtok,Sikkim,State,North-East,Museum,100,Budget
+990,Banjhakri Falls,Gangtok,Sikkim,State,North-East,Waterfall,200,Budget
+991,Hanuman Tok,Gangtok,Sikkim,State,North-East,Religious,200,Budget
+992,Tashi Viewpoint,Gangtok,Sikkim,State,North-East,Nature,150,Budget
+993,Yumthang Valley,Lachung,Sikkim,State,North-East,Nature,2500,Premium
+994,Zero Point (Yumesamdong),Lachung,Sikkim,State,North-East,Nature,3000,Premium
+995,Gurudongmar Lake,Lachen,Sikkim,State,North-East,Lakes & Rivers,3000,Premium
+996,Pelling Skywalk and Chenrezig Statue,Pelling,Sikkim,State,North-East,Religious,200,Budget
+997,Pemayangtse Monastery,Pelling,Sikkim,State,North-East,Religious,100,Budget
+998,Khecheopalri Lake,Pelling,Sikkim,State,North-East,Lakes & Rivers,300,Budget
+999,Rabdentse Ruins,Pelling,Sikkim,State,North-East,Heritage,100,Budget
+1000,Kanchenjunga Falls,Pelling,Sikkim,State,North-East,Waterfall,200,Budget
+1001,Char Dham Namchi,Namchi,Sikkim,State,North-East,Religious,200,Budget
+1002,Samdruptse Guru Padmasambhava Statue,Namchi,Sikkim,State,North-East,Religious,200,Budget
+1003,Temi Tea Garden,Namchi,Sikkim,State,North-East,Culture & Experiences,200,Budget
+1004,Buddha Park Ravangla,Ravangla,Sikkim,State,North-East,Religious,200,Budget
+1005,Zuluk Silk Route,Pakyong,Sikkim,State,North-East,Nature,2500,Premium
+1006,Tawang Monastery,Tawang,Arunachal Pradesh,State,North-East,Religious,300,Budget
+1007,Sela Pass,Tawang,Arunachal Pradesh,State,North-East,Nature,800,Moderate
+1008,Madhuri Lake (Sangetsar),Tawang,Arunachal Pradesh,State,North-East,Lakes & Rivers,1500,Premium
+1009,Jaswant Garh War Memorial,Tawang,Arunachal Pradesh,State,North-East,Heritage,500,Moderate
+1010,Nuranang Falls,Tawang,Arunachal Pradesh,State,North-East,Waterfall,500,Moderate
+1011,Tawang War Memorial,Tawang,Arunachal Pradesh,State,North-East,Heritage,100,Budget
+1012,Bum La Pass,Tawang,Arunachal Pradesh,State,North-East,Nature,2500,Premium
+1013,Dirang Valley,West Kameng,Arunachal Pradesh,State,North-East,Nature,500,Moderate
+1014,Bomdila Monastery,West Kameng,Arunachal Pradesh,State,North-East,Religious,200,Budget
+1015,Ziro Valley,Lower Subansiri,Arunachal Pradesh,State,North-East,Nature,600,Moderate
+1016,Namdapha National Park,Changlang,Arunachal Pradesh,State,North-East,Wildlife,1000,Moderate
+1017,Ita Fort,Itanagar,Arunachal Pradesh,State,North-East,Heritage,100,Budget
+1018,Ganga Lake (Gyakar Sinyi),Itanagar,Arunachal Pradesh,State,North-East,Lakes & Rivers,200,Budget
+1019,Siang River Rafting,Pasighat,Arunachal Pradesh,State,North-East,Adventure,800,Moderate
+1020,Parshuram Kund,Lohit,Arunachal Pradesh,State,North-East,Religious,400,Moderate
+1021,Mechuka Valley,Shi Yomi,Arunachal Pradesh,State,North-East,Nature,1000,Moderate
+1022,Mayudia Pass,Lower Dibang Valley,Arunachal Pradesh,State,North-East,Nature,800,Moderate
+1023,Kohima War Cemetery,Kohima,Nagaland,State,North-East,Heritage,100,Budget
+1024,Kisama Heritage Village,Kohima,Nagaland,State,North-East,Culture & Experiences,300,Budget
+1025,Dzukou Valley Trek,Kohima,Nagaland,State,North-East,Adventure,800,Moderate
+1026,Khonoma Green Village,Kohima,Nagaland,State,North-East,Heritage,500,Moderate
+1027,Japfu Peak,Kohima,Nagaland,State,North-East,Adventure,500,Moderate
+1028,Kohima State Museum,Kohima,Nagaland,State,North-East,Museum,100,Budget
+1029,Longkhum Village,Mokokchung,Nagaland,State,North-East,Hill Station,500,Moderate
+1030,Longwa Village,Mon,Nagaland,State,North-East,Heritage,1000,Moderate
+1031,Shilloi Lake,Phek,Nagaland,State,North-East,Lakes & Rivers,800,Moderate
+1032,Triple Falls Seithekema,Chumoukedima,Nagaland,State,North-East,Waterfall,300,Budget
+1033,Ntangki National Park,Peren,Nagaland,State,North-East,Wildlife,500,Moderate
+1034,Loktak Lake,Bishnupur,Manipur,State,North-East,Lakes & Rivers,500,Moderate
+1035,Keibul Lamjao National Park,Bishnupur,Manipur,State,North-East,Wildlife,500,Moderate
+1036,Sendra Island,Bishnupur,Manipur,State,North-East,Island,400,Moderate
+1037,INA Memorial Moirang,Bishnupur,Manipur,State,North-East,Museum,100,Budget
+1038,Kangla Fort,Imphal,Manipur,State,North-East,Heritage,100,Budget
+1039,Imphal War Cemetery,Imphal,Manipur,State,North-East,Heritage,100,Budget
+1040,Ima Keithel (Mothers' Market),Imphal,Manipur,State,North-East,Market & Shopping,300,Budget
+1041,Shree Govindajee Temple,Imphal,Manipur,State,North-East,Religious,100,Budget
+1042,Manipur State Museum,Imphal,Manipur,State,North-East,Museum,100,Budget
+1043,Shirui Hills,Ukhrul,Manipur,State,North-East,Adventure,800,Moderate
+1044,Khongjom War Memorial,Thoubal,Manipur,State,North-East,Heritage,150,Budget
+1045,Reiek Tlang,Mamit,Mizoram,State,North-East,Nature,400,Moderate
+1046,Dampa Tiger Reserve,Mamit,Mizoram,State,North-East,Wildlife,800,Moderate
+1047,Vantawng Falls,Serchhip,Mizoram,State,North-East,Waterfall,400,Moderate
+1048,Phawngpui (Blue Mountain),Lawngtlai,Mizoram,State,North-East,Adventure,1000,Moderate
+1049,Tam Dil Lake,Saitual,Mizoram,State,North-East,Lakes & Rivers,300,Budget
+1050,Palak Dil Lake,Siaha,Mizoram,State,North-East,Lakes & Rivers,600,Moderate
+1051,Solomon's Temple,Aizawl,Mizoram,State,North-East,Religious,100,Budget
+1052,Durtlang Hills,Aizawl,Mizoram,State,North-East,Nature,200,Budget
+1053,Mizoram State Museum,Aizawl,Mizoram,State,North-East,Museum,100,Budget
+1054,Bara Bazar Aizawl,Aizawl,Mizoram,State,North-East,Market & Shopping,300,Budget
+1055,Ujjayanta Palace,Agartala,Tripura,State,North-East,Heritage,100,Budget
+1056,Neermahal,Melaghar,Tripura,State,North-East,Heritage,200,Budget
+1057,Rudrasagar Lake,Melaghar,Tripura,State,North-East,Lakes & Rivers,200,Budget
+1058,Unakoti Rock Carvings,Unakoti,Tripura,State,North-East,Heritage,300,Budget
+1059,Tripura Sundari Temple,Udaipur (Tripura),Tripura,State,North-East,Religious,150,Budget
+1060,Chabimura,Gomati,Tripura,State,North-East,Heritage,500,Moderate
+1061,Jampui Hills,North Tripura,Tripura,State,North-East,Hill Station,500,Moderate
+1062,Sepahijala Wildlife Sanctuary,Sepahijala,Tripura,State,North-East,Wildlife,200,Budget
+1063,Dumboor Lake,Dhalai,Tripura,State,North-East,Lakes & Rivers,400,Moderate
+1064,Pilak Archaeological Site,South Tripura,Tripura,State,North-East,Heritage,200,Budget

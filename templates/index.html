@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Recommender</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='img/logo.svg') }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <img class="logo" src="{{ url_for('static', filename='img/logo.svg') }}" alt="" width="30" height="30">
+      <span class="brand">Travel Recommender</span>
+      <span class="topbar-note">Safety scores for travel in India</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="panel">
+      <h2 class="panel-title">Plan a trip</h2>
+      <form id="trip-form" novalidate>
+        <div class="field">
+          <label for="origin">Starting location</label>
+          <input id="origin" name="origin" type="text" value="Delhi" autocomplete="off" required>
+        </div>
+
+        <fieldset class="field">
+          <legend>What are you interested in?</legend>
+          <div class="chips">
+            {% for interest in interests %}
+            <label class="chip">
+              <input type="checkbox" name="interests" value="{{ interest }}" {% if interest == 'Nature' %}checked{% endif %}>
+              <span>{{ interest }}</span>
+            </label>
+            {% endfor %}
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="destination">Destination</label>
+          <input id="destination" name="destination" type="text" list="destination-list" placeholder="Any place in India" autocomplete="off">
+          <datalist id="destination-list"></datalist>
+          <p class="hint">Leave blank to get recommendations based on your interests.</p>
+        </div>
+
+        <fieldset class="field">
+          <legend>Travel dates</legend>
+          <div class="date-row">
+            <div>
+              <label class="sub-label" for="start-date">From</label>
+              <input id="start-date" name="start_date" type="date" min="{{ today }}">
+            </div>
+            <div>
+              <label class="sub-label" for="end-date">To</label>
+              <input id="end-date" name="end_date" type="date" min="{{ today }}">
+            </div>
+          </div>
+          <p class="hint">Optional. Weather and air quality use the forecast for these dates, up to about two weeks ahead. Leave the end date empty for a single day. Traffic is always as of now.</p>
+        </fieldset>
+
+        <button id="submit-btn" type="submit" class="button">Check safety</button>
+      </form>
+    </aside>
+
+    <section class="results" aria-live="polite" aria-busy="false" id="results"
+             data-crime="{{ weights.crime }}" data-weather="{{ weights.weather }}" data-traffic="{{ weights.traffic }}">
+      <div id="intro">
+        <div class="hero">
+          <div class="hero-text">
+            <h1 class="headline">Know how safe a trip is before you book it</h1>
+            <p class="lede">Each destination gets a safety score out of 100, built from crime history, weather and air quality (now, or forecast for your dates), and traffic on the way.</p>
+          </div>
+          <svg class="hero-art" viewBox="0 0 360 220" role="img" aria-label="Illustration of green hills, a winding road and a location pin">
+            <rect width="360" height="220" rx="14" fill="#eef6f0"/>
+            <circle cx="290" cy="52" r="26" fill="#ffe9a8"/>
+            <path d="M0 150 C50 100 90 110 140 135 C190 160 230 90 290 105 C320 113 345 130 360 140 V220 H0 Z" fill="#cfe8d7"/>
+            <path d="M0 175 C60 135 110 150 165 168 C220 186 270 140 360 165 V220 H0 Z" fill="#9fd1b2"/>
+            <path d="M0 200 C80 180 140 200 210 192 C270 186 320 190 360 196 V220 H0 Z" fill="#1f9a56"/>
+            <path d="M70 220 C100 195 150 195 170 178 C190 162 215 160 245 140" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+            <path d="M70 220 C100 195 150 195 170 178 C190 162 215 160 245 140" fill="none" stroke="#1a7f45" stroke-width="2" stroke-dasharray="7 8" stroke-linecap="round"/>
+            <g transform="translate(245 140)">
+              <path d="M0 0 C-22 -26 -26 -40 -26 -50 a26 26 0 1 1 52 0 C26 -40 22 -26 0 0 Z" fill="#1a7f45"/>
+              <circle cx="0" cy="-50" r="10" fill="#ffffff"/>
+            </g>
+            <g fill="#17703d">
+              <path d="M40 150 l14 -34 l14 34 Z"/><path d="M52 150 l11 -26 l11 26 Z" fill="#1a7f45"/>
+              <path d="M318 168 l12 -28 l12 28 Z"/>
+            </g>
+          </svg>
+        </div>
+
+        <h2 class="section-title">How the score is built</h2>
+        <div class="weights" role="img" aria-label="Score weights: crime {{ weights.crime }} percent, weather and air {{ weights.weather }} percent, traffic {{ weights.traffic }} percent">
+          <div class="weight-segment" style="flex: {{ weights.crime }}">
+            <div class="weight-bar"></div>
+            <p class="weight-name">Crime history, {{ weights.crime }}%</p>
+            <p class="weight-desc">Recorded incidents for the city, or the state when the city has no data.</p>
+          </div>
+          <div class="weight-segment" style="flex: {{ weights.weather }}">
+            <div class="weight-bar"></div>
+            <p class="weight-name">Weather and air, {{ weights.weather }}%</p>
+            <p class="weight-desc">Weather and air quality at the destination, now or on your dates.</p>
+          </div>
+          <div class="weight-segment" style="flex: {{ weights.traffic }}">
+            <div class="weight-bar"></div>
+            <p class="weight-name">Traffic, {{ weights.traffic }}%</p>
+            <p class="weight-desc">Live congestion on the route from your start.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="status" class="status" hidden></div>
+      <div id="skeletons" hidden aria-hidden="true">
+        <div class="skeleton-card"><div class="skeleton-photo"></div><div class="skeleton-body"><div class="skeleton-line wide"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></div></div>
+        <div class="skeleton-card"><div class="skeleton-photo"></div><div class="skeleton-body"><div class="skeleton-line wide"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></div></div>
+        <div class="skeleton-card"><div class="skeleton-photo"></div><div class="skeleton-body"><div class="skeleton-line wide"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></div></div>
+      </div>
+      <div id="notice" class="notice" hidden></div>
+      <div id="error" class="error" role="alert" hidden></div>
+      <div id="output" hidden></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>Crime figures come from the city and state datasets you supplied. Live weather from OpenWeatherMap and Open-Meteo, road data from Google Maps, place lookup from OpenStreetMap contributors.</p>
+    </div>
+  </footer>
+
+  <div id="art-library" hidden>
+    <template id="art-Nature">
+      <svg viewBox="0 0 200 140" aria-hidden="true">
+        <rect width="200" height="140" fill="#e8f4ec"/>
+        <circle cx="152" cy="34" r="16" fill="#ffe9a8"/>
+        <path d="M0 100 L45 48 L78 86 L108 56 L150 100 L200 70 V140 H0 Z" fill="#b7dcc4"/>
+        <path d="M0 118 C40 98 80 112 120 106 C150 102 175 108 200 100 V140 H0 Z" fill="#6cbf8c"/>
+        <path d="M0 132 C50 120 100 130 200 122 V140 H0 Z" fill="#1f9a56"/>
+        <path d="M34 120 l10 -30 l10 30 Z M44 120 l8 -22 l8 22 Z" fill="#17703d"/>
+        <path d="M150 124 l9 -26 l9 26 Z" fill="#17703d"/>
+      </svg>
+    </template>
+    <template id="art-Heritage">
+      <svg viewBox="0 0 200 140" aria-hidden="true">
+        <rect width="200" height="140" fill="#fbf3e2"/>
+        <circle cx="160" cy="32" r="14" fill="#ffe0a0"/>
+        <rect x="0" y="116" width="200" height="24" fill="#d9c9a3"/>
+        <rect x="52" y="76" width="96" height="40" fill="#f1e2bd"/>
+        <path d="M52 76 Q100 24 148 76 Z" fill="#e2ccA0"/>
+        <path d="M86 116 V94 a14 14 0 0 1 28 0 V116 Z" fill="#8a6a3a"/>
+        <rect x="36" y="58" width="12" height="58" fill="#e8d6ae"/>
+        <rect x="152" y="58" width="12" height="58" fill="#e8d6ae"/>
+        <path d="M36 58 a6 6 0 0 1 12 0 Z M152 58 a6 6 0 0 1 12 0 Z" fill="#c9ae78"/>
+        <rect x="98" y="26" width="4" height="14" fill="#8a6a3a"/>
+      </svg>
+    </template>
+    <template id="art-Adventure">
+      <svg viewBox="0 0 200 140" aria-hidden="true">
+        <rect width="200" height="140" fill="#e6f1fb"/>
+        <circle cx="40" cy="30" r="14" fill="#fff3c4"/>
+        <path d="M0 110 L50 40 L84 84 L116 30 L170 104 L200 80 V140 H0 Z" fill="#9fbfd9"/>
+        <path d="M116 30 L132 56 L120 52 L112 62 L102 50 Z" fill="#ffffff"/>
+        <path d="M50 40 L62 58 L54 55 L46 64 L38 54 Z" fill="#ffffff"/>
+        <path d="M0 124 C60 108 120 126 200 112 V140 H0 Z" fill="#5f8fb4"/>
+        <path d="M120 118 l22 -40" stroke="#14211a" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M142 78 l14 6 l-14 4 Z" fill="#d6453a"/>
+      </svg>
+    </template>
+    <template id="art-Beach">
+      <svg viewBox="0 0 200 140" aria-hidden="true">
+        <rect width="200" height="140" fill="#e4f5f7"/>
+        <circle cx="150" cy="36" r="18" fill="#ffe08a"/>
+        <rect y="70" width="200" height="40" fill="#7cc7d1"/>
+        <path d="M0 80 q12 -6 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0" fill="none" stroke="#bfe6ea" stroke-width="3"/>
+        <path d="M0 106 C60 96 130 112 200 100 V140 H0 Z" fill="#f2dfae"/>
+        <path d="M44 118 C46 100 46 88 42 72" fill="none" stroke="#7a5a30" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M42 72 q-16 -4 -24 6 M42 72 q14 -12 28 -4 M42 72 q-6 -14 -20 -14 M42 72 q8 -12 22 -10" fill="none" stroke="#1a7f45" stroke-width="4" stroke-linecap="round"/>
+        <path d="M120 96 a18 18 0 0 1 36 0 Z" fill="#d6453a"/>
+        <path d="M138 96 v22" stroke="#14211a" stroke-width="2.5"/>
+      </svg>
+    </template>
+    <template id="art-Religious">
+      <svg viewBox="0 0 200 140" aria-hidden="true">
+        <rect width="200" height="140" fill="#fdf0e6"/>
+        <circle cx="100" cy="46" r="26" fill="#ffe3c2"/>
+        <rect y="118" width="200" height="22" fill="#ecd3b8"/>
+        <path d="M60 118 V86 H140 V118 Z" fill="#f6dfc6"/>
+        <path d="M70 86 L100 52 L130 86 Z" fill="#e9b98c"/>
+        <path d="M86 52 L100 30 L114 52 Z" fill="#e0a272"/>
+        <rect x="99" y="18" width="2.5" height="14" fill="#8a5b00"/>
+        <path d="M99 18 l12 4 l-12 4 Z" fill="#d6453a"/>
+        <path d="M91 118 V100 a9 9 0 0 1 18 0 V118 Z" fill="#8a5b3a"/>
+        <circle cx="76" cy="104" r="4" fill="#ffffff" opacity=".7"/>
+        <circle cx="124" cy="104" r="4" fill="#ffffff" opacity=".7"/>
+      </svg>
+    </template>
+    <template id="art-default">
+      <svg viewBox="0 0 200 140" aria-hidden="true">
+        <rect width="200" height="140" fill="#eef6f0"/>
+        <path d="M0 108 C50 84 100 104 150 90 C175 84 190 90 200 94 V140 H0 Z" fill="#9fd1b2"/>
+        <path d="M0 126 C60 112 130 128 200 116 V140 H0 Z" fill="#1f9a56"/>
+        <g transform="translate(100 92)">
+          <path d="M0 0 C-14 -16 -16 -24 -16 -30 a16 16 0 1 1 32 0 C16 -24 14 -16 0 0 Z" fill="#1a7f45"/>
+          <circle cx="0" cy="-30" r="6" fill="#ffffff"/>
+        </g>
+      </svg>
+    </template>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
