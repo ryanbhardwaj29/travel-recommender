@@ -31,11 +31,10 @@ Every single place shows the minimum approximate cost of visiting in INR, with a
 
 Crime history 50%, weather and air quality 30%, traffic 20%. The weights are in config.py.
 
-City crime risk comes from data/india_city_crime.csv, which adds the two city crime files together: every row of india_city_crime_rates.csv plus the city incident counts from the old city workbook. It has 487 cities and towns in every state and UT. Six cities that were only in the old file (Ghaziabad, Kalyan, Ludhiana, Rajkot, Thane, Vasai) were added as new rows, and for 23 cities in both files the incident counts were added to the existing row. Three wrong rows were removed or fixed: Porbandar listed under Uttar Pradesh, Chandigarh listed under Punjab, and Amravati under Andhra Pradesh (renamed Amaravati).
+City crime risk comes from data/india_city_crime.csv, which adds the two city crime files together: every row of india_city_crime_rates.csv plus the city incident counts from the old city workbook. It has 487 cities and towns in every state and UT. S Porbandar listed under Uttar Pradesh, Chandigarh listed under Punjab, and Amravati under Andhra Pradesh (renamed Amaravati).
 
 A place or city is looked up in this file first, by its city and state (or the names in Also_Listed_As). The state workbook is only used when the city is not in the file. A city's risk starts from its state's serious-crime risk (below) and is then adjusted with the city's own figures:
 - NCRB 2023 metro rate (18 cities, e.g. Delhi, Kochi, Kolkata): the metro rate divided by the state's overall rate. Both are counted by the same police force, so differences in how states register cases cancel out. Kochi registers about twice Kerala's rate, so it sits above Kerala; Kolkata registers less than half of West Bengal's, so it sits well below.
-- City incident counts only (11 cities, e.g. Agra, Thane): the share of recorded incidents that were violent, against the average share across the file. The counts are not per person, so their size cannot be compared between cities, but the share can.
 - State average rows (the rest): the row gives no figures of its own, so the city takes its state's serious-crime risk. These are still shown as "City data (<city>)", because the city has a row in the city file. "State data" is only shown when a place's city is not in the city file at all.
 
 The adjustment is 0.15 x log2(comparison): twice the state's rate adds 0.15, half of it takes 0.15 away, and the result stays between 0 and 1. The 0.15 is CITY_ADJUST_WEIGHT in config.py. The file's State_Crime_Rate_2023, Crime_Rate_Used and Crime_Safety_Score columns are kept for reference but not used for the score, because they are built from the overall crime rate, which mainly measures how many cases a state registers.
@@ -66,7 +65,7 @@ Each result shows a drawn picture for its category. No photos are downloaded fro
 
 ## API keys
 
-Keys live in the .env file (not for sharing or committing):
+Keys live in the .env file (not for sharing):
 
     OPENWEATHER_API_KEY=...
     GOOGLE_MAPS_API_KEY=...
